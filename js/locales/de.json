@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Zwei Flammen",
       "text": "Ihr treibt euch gegenseitig an. Alles startet schnell, und jemand muss Wasser mitbringen.",
-      "ask": "Wer sagt Stopp, wenn wir beide zu schnell sind?"
+      "ask": "Wer sagt Stopp, wenn wir beide zu schnell sind?",
+      "snag": "Ihr wollt beide zuerst reden, also wird es lauter. Vielleicht gewinnt jemand, aber niemand hat zugehört.",
+      "try": "Macht eine lustige Wette, bei der ihr euch bewegt. Wer verliert, kauft die Snacks."
     },
     "earth-fire": {
       "name": "Lagerfeuer",
       "text": "Eine Person zündet an, die andere hält es am Brennen. Das Tempo ist verschieden, die Wärme bleibt.",
-      "ask": "Welches Tempo tut jedem von uns gut?"
+      "ask": "Welches Tempo tut jedem von uns gut?",
+      "snag": "Feuer will es heute, Erde will sich erst informieren. Das wirkt schnell wie Drängen und Sturheit.",
+      "try": "Die Feuerseite wählt, was ihr macht, die Erdseite legt Datum und Liste fest."
     },
     "air-fire": {
       "name": "Wind und Flamme",
       "text": "Ideen machen das Feuer größer. Eure Abende werden lang.",
-      "ask": "Welche unserer Ideen wollen wir wirklich umsetzen?"
+      "ask": "Welche unserer Ideen wollen wir wirklich umsetzen?",
+      "snag": "Reden macht Spaß, und so sammeln sich Versprechen. Die nicht gehaltenen tun irgendwann weh.",
+      "try": "Nehmt eine Sache, über die ihr immer nur redet, und bucht sie heute."
     },
     "fire-water": {
       "name": "Dampf",
       "text": "Eins kocht, eins fließt. Zusammen bewegt ihr viel, wenn niemand überhitzt.",
-      "ask": "Was beruhigt dich nach einem Streit?"
+      "ask": "Was beruhigt dich nach einem Streit?",
+      "snag": "Feuer sagt es sofort, Wasser erst viel später. Die Stille dazwischen könnt ihr verschieden deuten.",
+      "try": "Macht nach einem Streit eine Uhrzeit zum Reden aus und fragt bis dahin nichts."
     },
     "earth-earth": {
       "name": "Zwei Berge",
       "text": "Ihr baut langsam, und es hält. Lasst ein Fenster offen für Neues.",
-      "ask": "Was probieren wir diesen Monat Neues aus?"
+      "ask": "Was probieren wir diesen Monat Neues aus?",
+      "snag": "Ihr haltet beide so lange still, bis der Moment vorbei ist. Ruhe heißt nicht immer, dass alles gut ist.",
+      "try": "Esst einmal nicht am üblichen Ort, sondern dort, wo ihr beide noch nie wart."
     },
     "air-earth": {
       "name": "Drachen über dem Feld",
       "text": "Eins fliegt, eins hält die Schnur. Ihr braucht euch mehr, als es aussieht.",
-      "ask": "Wann willst du Freiheit, und wann willst du mich in der Nähe?"
+      "ask": "Wann willst du Freiheit, und wann willst du mich in der Nähe?",
+      "snag": "Luft redet von Möglichkeiten, Erde hört Versprechen. „Irgendwann“ kann zweierlei bedeuten.",
+      "try": "Schreibt drei Ideen auf und gebt nur einer ein Datum."
     },
     "earth-water": {
       "name": "Garten nach dem Regen",
       "text": "Eins gibt Form, eins gibt Leben. Stille Fürsorge wächst hier gut.",
-      "ask": "Welche kleine Geste zeigt dir, dass du wichtig bist?"
+      "ask": "Welche kleine Geste zeigt dir, dass du wichtig bist?",
+      "snag": "Ihr kümmert euch umeinander und schiebt den Satz „Ich kann nicht mehr“ auf. Wird Hilfe normal, wird Danke seltener.",
+      "try": "Nenn eine Kleinigkeit, die der andere heute getan hat, und bedank dich dafür."
     },
     "air-air": {
       "name": "Zwei Brisen",
       "text": "Das Gespräch endet nie. Entscheidet eine Sache, bevor ihr das Thema wechselt.",
-      "ask": "Worüber haben wir oft geredet und nie entschieden?"
+      "ask": "Worüber haben wir oft geredet und nie entschieden?",
+      "snag": "Gefragt war ein Gefühl, zurück kommt eine Meinung. Manche Tage sind voller Worte, und das Gefühl bleibt ungehört.",
+      "try": "Lasst die Handys liegen, geht 20 Minuten und redet nur darüber, wie es euch geht."
     },
     "air-water": {
       "name": "Seewind",
       "text": "Eins wirbelt auf, eins geht tiefer. Ein kleiner Witz macht schwere Tage leichter.",
-      "ask": "Woran merke ich, dass du ernst reden willst?"
+      "ask": "Woran merke ich, dass du ernst reden willst?",
+      "snag": "Wasser erzählt ein Gefühl, Luft bietet vielleicht eine Lösung an. Ein Witz klingt manchmal, als wäre es nicht wichtig.",
+      "try": "Frag vor dem Zuhören: „Soll ich nur zuhören oder mit dir überlegen?“"
     },
     "water-water": {
       "name": "Zwei Flüsse",
       "text": "Ihr versteht euch ohne Worte. Sagt es trotzdem ab und zu.",
-      "ask": "Was hätte ich dich fragen sollen?"
+      "ask": "Was hätte ich dich fragen sollen?",
+      "snag": "Sinkt bei einem die Stimmung, sinkt sie leicht bei beiden. Ihr verlasst euch darauf, dass der andere es merkt, und Ungesagtes sammelt sich.",
+      "try": "Beschreibt eure Stimmung heute als Wetter, jeder einmal, und nennt dazu einen Wunsch."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Nutze die Symbole nicht für Kompatibilitätswerte, sondern als offene Gesprächsanlässe, um über Kommunikationsmuster, persönliche Grenzen und Konfliktlösungen zu sprechen.",
     "faq4_q": "Werden meine ausgewählten Sternzeichen gespeichert?",
     "faq4_a": "Nein. Alle Auswertungen laufen rein lokal in deinem Browser. Es werden keinerlei Geburtsdaten, Sternzeichen oder Paardaten an externe Server übermittelt."
+  },
+  "more": {
+    "title": "Noch etwas mehr über euch",
+    "snag": "Wo es knirschen kann",
+    "pace": "Wenn ihr etwas entscheidet",
+    "try": "Probiert das diese Woche"
+  },
+  "pace": {
+    "cc": "Beide Zeichen fangen gern an. Wechselt euch beim Führen ab, dann wird es leichter.",
+    "cf": "Einer fängt an, einer hält durch. Klärt vorher, wie weit ihr gehen wollt.",
+    "cm": "Einer gibt die Richtung vor, einer passt sich an. Fragt noch einmal nach, was der sich Anpassende möchte.",
+    "ff": "Ihr ändert beide ungern eine Entscheidung. Nennt zuerst jeder eine Sache, bei der ihr nachgeben könnt.",
+    "fm": "Einer möchte es lassen, wie es ist, einer möchte es ändern. Legt eine Sache fest und lasst den Rest offen.",
+    "mm": "Beide Zeichen richten sich nach der Lage. Bestimmt vorher, wer am Ende entscheidet."
   }
 }

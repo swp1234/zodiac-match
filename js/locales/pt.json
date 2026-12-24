@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Duas chamas",
       "text": "Vocês se empurram para a frente. Tudo começa rápido, e alguém precisa trazer água.",
-      "ask": "Quem pede para parar quando nós dois vamos rápido demais?"
+      "ask": "Quem pede para parar quando nós dois vamos rápido demais?",
+      "snag": "Os dois querem falar primeiro, e a voz vai subindo. Alguém pode ganhar sem que ninguém tenha escutado.",
+      "try": "Façam uma aposta divertida que ponha vocês em movimento. Quem perder paga o lanche."
     },
     "earth-fire": {
       "name": "Fogueira",
       "text": "Um acende, o outro mantém aceso. O ritmo muda, o calor fica.",
-      "ask": "Que ritmo é bom para cada um de nós?"
+      "ask": "Que ritmo é bom para cada um de nós?",
+      "snag": "O fogo quer fazer hoje, e a terra quer se informar antes. Pode parecer pressa e teimosia.",
+      "try": "O lado do fogo escolhe o programa, e o da terra marca a data e faz a lista."
     },
     "air-fire": {
       "name": "Vento e chama",
       "text": "As ideias aumentam o fogo. As noites de vocês vão longe.",
-      "ask": "Qual das nossas ideias queremos mesmo fazer?"
+      "ask": "Qual das nossas ideias queremos mesmo fazer?",
+      "snag": "Conversar é gostoso, e as promessas se acumulam. As que não se cumprem começam a doer.",
+      "try": "Escolham algo de que só falam e reservem hoje mesmo."
     },
     "fire-water": {
       "name": "Vapor",
       "text": "Um ferve, o outro flui. Juntos vocês movem coisas, se ninguém esquentar demais.",
-      "ask": "O que ajuda você a se acalmar depois de uma briga?"
+      "ask": "O que ajuda você a se acalmar depois de uma briga?",
+      "snag": "O fogo fala na hora, e a água, bem depois. Cada um pode entender esse silêncio de um jeito.",
+      "try": "Depois de uma briga, combinem uma hora para conversar e não perguntem nada antes."
     },
     "earth-earth": {
       "name": "Duas montanhas",
       "text": "Vocês constroem devagar e fica firme. Deixem uma janela aberta para o novo.",
-      "ask": "Que coisa nova vamos tentar este mês?"
+      "ask": "Que coisa nova vamos tentar este mês?",
+      "snag": "Os dois aguentam até passar a hora de falar. Silêncio nem sempre quer dizer que está tudo bem.",
+      "try": "Troquem o lugar de sempre por um em que nenhum dos dois esteve."
     },
     "air-earth": {
       "name": "Pipa sobre o campo",
       "text": "Um voa, o outro segura a linha. Vocês precisam um do outro mais do que parece.",
-      "ask": "Quando você quer liberdade e quando me quer por perto?"
+      "ask": "Quando você quer liberdade e quando me quer por perto?",
+      "snag": "O ar fala de possibilidades, e a terra ouve promessas. “Um dia” pode significar duas coisas diferentes.",
+      "try": "Escrevam três ideias e ponham data em apenas uma."
     },
     "earth-water": {
       "name": "Jardim depois da chuva",
       "text": "Um dá forma, o outro dá vida. Aqui o cuidado silencioso cresce bem.",
-      "ask": "Que pequeno gesto faz você se sentir querido?"
+      "ask": "Que pequeno gesto faz você se sentir querido?",
+      "snag": "Vocês se cuidam tanto que deixam para depois dizer que não aguentam mais. Quando a ajuda vira hábito, o obrigado some.",
+      "try": "Cite uma coisa pequena que a outra pessoa fez hoje e agradeça."
     },
     "air-air": {
       "name": "Duas brisas",
       "text": "A conversa nunca acaba. Decidam uma coisa antes de mudar de assunto.",
-      "ask": "Sobre o que já falamos e nunca decidimos?"
+      "ask": "Sobre o que já falamos e nunca decidimos?",
+      "snag": "A pergunta é sobre sentimento, e a resposta vem como opinião. Há dias com muitas palavras e pouco coração.",
+      "try": "Deixem o celular, caminhem 20 minutos e falem só de como se sentem."
     },
     "air-water": {
       "name": "Vento do mar",
       "text": "Um agita, o outro aprofunda. Uma piada leve alivia um dia pesado.",
-      "ask": "Como percebo que você quer falar sério?"
+      "ask": "Como percebo que você quer falar sério?",
+      "snag": "A água conta o que sente, e o ar pode oferecer uma solução. Uma piada às vezes soa como pouco caso.",
+      "try": "Antes de ouvir, pergunte: “Quer que eu só escute ou que a gente pense junto?”"
     },
     "water-water": {
       "name": "Dois rios",
       "text": "Vocês se entendem sem palavras. Digam mesmo assim, de vez em quando.",
-      "ask": "O que você queria que eu tivesse perguntado?"
+      "ask": "O que você queria que eu tivesse perguntado?",
+      "snag": "Quando um afunda, é fácil os dois afundarem. Vocês confiam que o outro vai perceber, e o que não foi dito se acumula.",
+      "try": "Descrevam o humor de hoje como se fosse o tempo, um de cada, e digam uma coisa que gostariam."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Em vez de buscar pontuações de compatibilidade, utilize os arquétipos como pontes de conversa para discutir hábitos de diálogo, limites emocionais e conciliação de desacordos.",
     "faq4_q": "Minhas escolhas de signos são salvas ou rastreadas?",
     "faq4_a": "Não. Todas as comparações ocorrem inteiramente no seu navegador local. Nenhuma data ou seleção de signos é enviada para servidores externos."
+  },
+  "more": {
+    "title": "Um pouco mais sobre vocês",
+    "snag": "Onde podem se chocar",
+    "pace": "Na hora de decidir",
+    "try": "Tentem esta semana"
+  },
+  "pace": {
+    "cc": "Os dois signos gostam de começar. Revezem quem conduz e fica mais fácil.",
+    "cf": "Um começa, e o outro mantém. Antes de começar, combinem até onde vão.",
+    "cm": "Um dá a direção, e o outro se adapta. Perguntem mais uma vez o que quer quem se adapta.",
+    "ff": "Nenhum dos dois muda de decisão com facilidade. Cada um pode dizer primeiro uma coisa em que cede.",
+    "fm": "Um quer manter como está, e o outro quer mudar. Fixem uma só coisa e deixem o resto em aberto.",
+    "mm": "Os dois signos mudam conforme a situação. Escolham antes quem dá a palavra final."
   }
 }

@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Dos llamas",
       "text": "Os empujáis a avanzar. Todo empieza rápido, y alguien tiene que traer agua.",
-      "ask": "¿Quién dice basta cuando los dos vamos demasiado rápido?"
+      "ask": "¿Quién dice basta cuando los dos vamos demasiado rápido?",
+      "snag": "Los dos queréis hablar primero y la voz va subiendo. Puede que alguien gane y nadie haya escuchado.",
+      "try": "Haced una apuesta divertida que os haga moveros. Quien pierda paga la merienda."
     },
     "earth-fire": {
       "name": "Hoguera",
       "text": "Uno la enciende y el otro la mantiene. El ritmo cambia, el calor queda.",
-      "ask": "¿Qué ritmo le va bien a cada uno?"
+      "ask": "¿Qué ritmo le va bien a cada uno?",
+      "snag": "El fuego quiere hacerlo hoy y la tierra quiere informarse antes. Puede parecer prisa y terquedad.",
+      "try": "Que el lado de fuego elija el plan y el de tierra ponga la fecha y la lista."
     },
     "air-fire": {
       "name": "Viento y llama",
       "text": "Las ideas avivan el fuego. Vuestras noches se alargan.",
-      "ask": "¿Cuál de nuestras ideas queremos hacer de verdad?"
+      "ask": "¿Cuál de nuestras ideas queremos hacer de verdad?",
+      "snag": "Hablar es divertido y las promesas se acumulan. Las que no se cumplen acaban doliendo.",
+      "try": "Elegid algo de lo que solo habláis y reservadlo hoy."
     },
     "fire-water": {
       "name": "Vapor",
       "text": "Uno hierve y el otro fluye. Juntos movéis cosas, si nadie se calienta de más.",
-      "ask": "¿Qué te ayuda a calmarte después de discutir?"
+      "ask": "¿Qué te ayuda a calmarte después de discutir?",
+      "snag": "El fuego lo dice al momento y el agua, mucho después. Cada uno puede leer ese silencio a su manera.",
+      "try": "Tras una discusión, fijad una hora para volver a hablar y no preguntéis nada antes."
     },
     "earth-earth": {
       "name": "Dos montañas",
       "text": "Construís despacio y aguanta. Dejad una ventana abierta a lo nuevo.",
-      "ask": "¿Qué cosa nueva probamos este mes?"
+      "ask": "¿Qué cosa nueva probamos este mes?",
+      "snag": "Los dos aguantáis hasta que se pasa el momento de decirlo. El silencio no siempre significa que todo va bien.",
+      "try": "Cambiad el sitio de siempre por uno donde no haya estado ninguno."
     },
     "air-earth": {
       "name": "Cometa sobre el campo",
       "text": "Uno vuela y el otro sujeta el hilo. Os necesitáis más de lo que parece.",
-      "ask": "¿Cuándo quieres libertad y cuándo me quieres cerca?"
+      "ask": "¿Cuándo quieres libertad y cuándo me quieres cerca?",
+      "snag": "El aire habla de posibilidades y la tierra oye promesas. «Algún día» puede significar dos cosas distintas.",
+      "try": "Escribid tres ideas y poned fecha solo a una."
     },
     "earth-water": {
       "name": "Jardín tras la lluvia",
       "text": "Uno da forma y el otro da vida. Aquí crece bien el cuidado callado.",
-      "ask": "¿Qué pequeño gesto te hace sentir querido?"
+      "ask": "¿Qué pequeño gesto te hace sentir querido?",
+      "snag": "Os cuidáis tanto que dejáis para luego decir que no podéis más. Cuando la ayuda se da por hecha, hay menos gracias.",
+      "try": "Nombra una cosa pequeña que la otra persona hizo hoy y dale las gracias."
     },
     "air-air": {
       "name": "Dos brisas",
       "text": "La charla no termina nunca. Decidid una cosa antes de cambiar de tema.",
-      "ask": "¿De qué hemos hablado sin decidirlo nunca?"
+      "ask": "¿De qué hemos hablado sin decidirlo nunca?",
+      "snag": "Preguntas por un sentimiento y recibes una opinión. Hay días con muchas palabras y poco corazón.",
+      "try": "Dejad el móvil, caminad 20 minutos y hablad solo de cómo os sentís."
     },
     "air-water": {
       "name": "Viento del mar",
       "text": "Uno agita y el otro da profundidad. Una broma ligera alivia un día pesado.",
-      "ask": "¿Cómo noto que quieres hablar en serio?"
+      "ask": "¿Cómo noto que quieres hablar en serio?",
+      "snag": "El agua cuenta lo que siente y el aire puede ofrecer una solución. A veces una broma suena a no darle importancia.",
+      "try": "Antes de escuchar, pregunta: «¿Te escucho o lo pensamos juntos?»."
     },
     "water-water": {
       "name": "Dos ríos",
       "text": "Os entendéis sin palabras. Decidlo igual, de vez en cuando.",
-      "ask": "¿Qué te habría gustado que te preguntara?"
+      "ask": "¿Qué te habría gustado que te preguntara?",
+      "snag": "Si uno se hunde, es fácil que os hundáis los dos. Confiáis en que el otro lo note y lo no dicho se acumula.",
+      "try": "Contad vuestro ánimo de hoy como si fuera el tiempo, uno cada uno, y añadid algo que os gustaría."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "En lugar de buscar puntajes de compatibilidad, use los arquetipos simbólicos como disparadores de conversación para explorar la comunicación, los límites emocionales y la reparación de conflictos.",
     "faq4_q": "¿Se guardan o rastrean mis elecciones de signos zodiacales?",
     "faq4_a": "No. Todas las comparaciones se ejecutan localmente en su navegador. No se transmiten ni registran fechas de nacimiento ni consultas interpersonales en servidores externos."
+  },
+  "more": {
+    "title": "Un poco más sobre los dos",
+    "snag": "Dónde podéis chocar",
+    "pace": "Cuando hay que decidir",
+    "try": "Probad esta semana"
+  },
+  "pace": {
+    "cc": "A los dos signos les gusta empezar. Turnaos para llevar la iniciativa y será más fácil.",
+    "cf": "Uno empieza y el otro lo mantiene. Antes de empezar, acordad hasta dónde vais a llegar.",
+    "cm": "Uno marca la dirección y el otro se adapta. Preguntad una vez más qué quiere quien se adapta.",
+    "ff": "A ninguno le resulta fácil cambiar de decisión. Que cada uno diga primero algo en lo que puede ceder.",
+    "fm": "Uno quiere dejarlo como está y el otro quiere cambiarlo. Fijad una sola cosa y dejad abierto lo demás.",
+    "mm": "Los dos signos cambian según la situación. Elegid antes quién tendrá la última palabra."
   }
 }

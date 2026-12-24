@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Dua nyala api",
       "text": "Kalian saling mendorong maju. Awalnya cepat, jadi harus ada yang membawa air.",
-      "ask": "Siapa yang bilang berhenti saat kita berdua terlalu cepat?"
+      "ask": "Siapa yang bilang berhenti saat kita berdua terlalu cepat?",
+      "snag": "Kalian sama-sama ingin bicara duluan, jadi suara mudah meninggi. Bisa ada yang menang, tapi tidak ada yang mendengar.",
+      "try": "Buat taruhan seru yang bikin bergerak. Yang kalah beli camilan."
     },
     "earth-fire": {
       "name": "Api unggun",
       "text": "Yang satu menyalakan, yang lain menjaga. Iramanya berbeda, hangatnya tetap.",
-      "ask": "Irama seperti apa yang pas untuk kita masing-masing?"
+      "ask": "Irama seperti apa yang pas untuk kita masing-masing?",
+      "snag": "Api ingin hari ini, tanah ingin cari tahu dulu. Bisa terlihat seperti mendesak dan keras kepala.",
+      "try": "Pihak api memilih kegiatannya, pihak tanah menentukan tanggal dan daftar bawaannya."
     },
     "air-fire": {
       "name": "Angin dan api",
       "text": "Ide membuat api makin besar. Malam kalian selalu panjang.",
-      "ask": "Ide mana yang benar-benar ingin kita lakukan?"
+      "ask": "Ide mana yang benar-benar ingin kita lakukan?",
+      "snag": "Ngobrolnya seru, jadi janji mudah bertambah. Janji yang tidak ditepati lama-lama bikin kecewa.",
+      "try": "Pilih satu hal yang selama ini cuma dibicarakan, lalu pesan hari ini."
     },
     "fire-water": {
       "name": "Uap",
       "text": "Yang satu mendidih, yang lain mengalir. Bersama kalian kuat, asal tidak terlalu panas.",
-      "ask": "Apa yang membuatmu tenang setelah bertengkar?"
+      "ask": "Apa yang membuatmu tenang setelah bertengkar?",
+      "snag": "Api langsung bicara, air baru bicara lama kemudian. Diam di antaranya bisa kalian artikan berbeda.",
+      "try": "Setelah bertengkar, tentukan jam untuk bicara lagi dan jangan bertanya sebelum itu."
     },
     "earth-earth": {
       "name": "Dua gunung",
       "text": "Kalian membangun pelan dan hasilnya kokoh. Buka satu jendela untuk hal baru.",
-      "ask": "Hal baru apa yang kita coba bulan ini?"
+      "ask": "Hal baru apa yang kita coba bulan ini?",
+      "snag": "Kalian sama-sama menahan sampai waktunya lewat. Diam tidak selalu berarti baik-baik saja.",
+      "try": "Ganti tempat makan biasa dengan tempat yang belum pernah kalian datangi."
     },
     "air-earth": {
       "name": "Layang-layang di atas ladang",
       "text": "Yang satu terbang, yang lain memegang benang. Kalian lebih saling butuh daripada kelihatannya.",
-      "ask": "Kapan kamu ingin bebas, dan kapan kamu ingin aku dekat?"
+      "ask": "Kapan kamu ingin bebas, dan kapan kamu ingin aku dekat?",
+      "snag": "Udara bicara kemungkinan, tanah mendengarnya sebagai janji. “Kapan-kapan” bisa berarti dua hal berbeda.",
+      "try": "Tulis tiga ide dan beri tanggal pada satu saja."
     },
     "earth-water": {
       "name": "Kebun setelah hujan",
       "text": "Yang satu memberi bentuk, yang lain memberi kehidupan. Perhatian yang tenang tumbuh subur.",
-      "ask": "Tindakan kecil apa yang membuatmu merasa disayang?"
+      "ask": "Tindakan kecil apa yang membuatmu merasa disayang?",
+      "snag": "Kalian saling menjaga sampai menunda bilang lelah. Saat bantuan jadi biasa, terima kasih makin jarang.",
+      "try": "Sebutkan satu hal kecil yang dia lakukan hari ini dan ucapkan terima kasih."
     },
     "air-air": {
       "name": "Dua angin sepoi",
       "text": "Obrolan tak pernah habis. Putuskan satu hal sebelum ganti topik.",
-      "ask": "Apa yang sering kita bahas tetapi belum diputuskan?"
+      "ask": "Apa yang sering kita bahas tetapi belum diputuskan?",
+      "snag": "Yang ditanya perasaan, yang datang pendapat. Ada hari penuh kata, tapi isi hati tidak terdengar.",
+      "try": "Tinggalkan ponsel, jalan 20 menit, dan bicarakan perasaan saja."
     },
     "air-water": {
       "name": "Angin laut",
       "text": "Yang satu membuat riak, yang lain memperdalam. Lelucon ringan bisa mengangkat hari yang berat.",
-      "ask": "Bagaimana aku tahu kamu ingin bicara serius?"
+      "ask": "Bagaimana aku tahu kamu ingin bicara serius?",
+      "snag": "Air bercerita soal perasaan, udara bisa langsung memberi solusi. Candaan kadang terdengar seperti menyepelekan.",
+      "try": "Sebelum mendengar, tanya dulu: “Mau didengar saja, atau dipikirkan bareng?”"
     },
     "water-water": {
       "name": "Dua sungai",
       "text": "Kalian paham tanpa kata. Tetap ucapkan sesekali.",
-      "ask": "Apa yang kamu harap pernah kutanyakan?"
+      "ask": "Apa yang kamu harap pernah kutanyakan?",
+      "snag": "Kalau satu murung, dua-duanya mudah ikut murung. Karena percaya dia akan paham, yang tak terucap menumpuk.",
+      "try": "Gambarkan suasana hati hari ini sebagai cuaca, satu orang satu, lalu tambahkan satu keinginan."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Alih-alih mencari skor kecocokan, gunakan arketipe simbolis ini sebagai pemicu obrolan untuk mendiskusikan gaya komunikasi, batasan emosional, dan rekonsiliasi saat terjadi kesalahpahaman.",
     "faq4_q": "Apakah pilihan zodiak saya disimpan di server?",
     "faq4_a": "Tidak sama sekali. Semua pemrosesan berlangsung sepenuhnya di perambanmu sendiri. Tidak ada tanggal lahir atau riwayat pilihan yang dikirim ke server luar."
+  },
+  "more": {
+    "title": "Sedikit lagi tentang kalian",
+    "snag": "Tempat kalian mudah berbenturan",
+    "pace": "Saat harus memutuskan",
+    "try": "Coba minggu ini"
+  },
+  "pace": {
+    "cc": "Kedua zodiak ini suka memulai. Bergantian memimpin akan lebih enak.",
+    "cf": "Satu memulai, satu menjaga sampai lama. Sebelum mulai, sepakati mau sampai mana.",
+    "cm": "Satu menentukan arah, satu menyesuaikan. Tanyakan sekali lagi apa yang diinginkan pihak yang menyesuaikan.",
+    "ff": "Kalian sama-sama tidak mudah mengubah keputusan. Masing-masing sebutkan dulu satu hal yang bisa dilepas.",
+    "fm": "Satu ingin tetap begini, satu ingin mencoba yang lain. Tetapkan satu hal yang wajib, sisanya biarkan terbuka.",
+    "mm": "Kedua zodiak ini mengikuti keadaan. Pilih dari awal siapa yang memutuskan terakhir."
   }
 }

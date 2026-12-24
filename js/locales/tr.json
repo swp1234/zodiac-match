@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "İki alev",
       "text": "Birbirinizi ileri itersiniz. Her şey hızlı başlar, birinin de su getirmesi gerekir.",
-      "ask": "İkimiz de çok hızlıyken kim dur diyecek?"
+      "ask": "İkimiz de çok hızlıyken kim dur diyecek?",
+      "snag": "İkiniz de önce konuşmak istersiniz, sesler yükselir. Biri kazanabilir ama kimse dinlememiş olabilir.",
+      "try": "Hareketli, eğlenceli bir iddiaya girin. Kaybeden atıştırmalıkları alsın."
     },
     "earth-fire": {
       "name": "Kamp ateşi",
       "text": "Biri yakar, diğeri söndürmez. Hızınız farklı, sıcaklığınız aynı.",
-      "ask": "Her birimize hangi hız iyi geliyor?"
+      "ask": "Her birimize hangi hız iyi geliyor?",
+      "snag": "Ateş bugün yapmak ister, toprak önce araştırmak ister. Bu, acele ve inat gibi görünebilir.",
+      "try": "Ne yapılacağını ateş tarafı seçsin, tarihi ve listeyi toprak tarafı belirlesin."
     },
     "air-fire": {
       "name": "Rüzgâr ve alev",
       "text": "Fikirler ateşi büyütür. Akşamlarınız hep uzar.",
-      "ask": "Hangi fikrimizi gerçekten yapmak istiyoruz?"
+      "ask": "Hangi fikrimizi gerçekten yapmak istiyoruz?",
+      "snag": "Konuşmak keyifli, sözler de kolayca birikir. Tutulmayanlar zamanla kırar.",
+      "try": "Hep konuşup yapmadığınız bir şeyi seçin ve bugün yerinizi ayırtın."
     },
     "fire-water": {
       "name": "Buhar",
       "text": "Biri kaynar, diğeri akar. Kimse fazla ısınmazsa birlikte çok şey yaparsınız.",
-      "ask": "Tartışmadan sonra seni ne sakinleştirir?"
+      "ask": "Tartışmadan sonra seni ne sakinleştirir?",
+      "snag": "Ateş hemen söyler, su çok sonra söyler. Aradaki sessizliği farklı yorumlayabilirsiniz.",
+      "try": "Tartışmadan sonra yeniden konuşacağınız saati belirleyin ve o saate kadar soru sormayın."
     },
     "earth-earth": {
       "name": "İki dağ",
       "text": "Yavaş kurarsınız ve sağlam olur. Yeni şeylere bir pencere açık bırakın.",
-      "ask": "Bu ay hangi yeni şeyi deneyelim?"
+      "ask": "Bu ay hangi yeni şeyi deneyelim?",
+      "snag": "İkiniz de susar, söyleme anını kaçırırsınız. Sessizlik her zaman “iyiyim” demek değildir.",
+      "try": "Her zamanki yer yerine ikinizin de gitmediği bir yerde yemek yiyin."
     },
     "air-earth": {
       "name": "Tarlanın üstünde uçurtma",
       "text": "Biri uçar, diğeri ipi tutar. Birbirinize göründüğünden daha çok ihtiyacınız var.",
-      "ask": "Ne zaman özgürlük, ne zaman beni yanında istersin?"
+      "ask": "Ne zaman özgürlük, ne zaman beni yanında istersin?",
+      "snag": "Hava olasılıklardan söz eder, toprak bunu söz olarak duyar. “Bir gün” ikiniz için farklı olabilir.",
+      "try": "Üç fikir yazın ve yalnızca birine tarih koyun."
     },
     "earth-water": {
       "name": "Yağmur sonrası bahçe",
       "text": "Biri biçim, diğeri can verir. Sessiz ilgi burada iyi büyür.",
-      "ask": "Hangi küçük davranış sana değer verildiğini hissettirir?"
+      "ask": "Hangi küçük davranış sana değer verildiğini hissettirir?",
+      "snag": "Birbirinize bakarken yorulduğunuzu söylemeyi ertelersiniz. Yardım alışkanlık olunca teşekkür azalır.",
+      "try": "Karşınızdakinin bugün yaptığı küçük bir şeyi söyleyin ve teşekkür edin."
     },
     "air-air": {
       "name": "İki esinti",
       "text": "Sohbet hiç bitmez. Konuyu değiştirmeden bir şeye karar verin.",
-      "ask": "Neyi konuştuk ama hiç karara bağlamadık?"
+      "ask": "Neyi konuştuk ama hiç karara bağlamadık?",
+      "snag": "Duygu sorulur, görüş gelir. Bazı günler çok konuşulur ama duygular duyulmaz.",
+      "try": "Telefonları bırakın, 20 dakika yürüyün ve yalnızca nasıl hissettiğinizi konuşun."
     },
     "air-water": {
       "name": "Deniz rüzgârı",
       "text": "Biri dalgalandırır, diğeri derinleştirir. Hafif bir şaka ağır bir günü kaldırır.",
-      "ask": "Ciddi konuşmak istediğini nasıl anlarım?"
+      "ask": "Ciddi konuşmak istediğini nasıl anlarım?",
+      "snag": "Su duygusunu anlatır, hava çözüm sunabilir. Şaka da bazen önemsememek gibi duyulur.",
+      "try": "Dinlemeden önce sorun: “Sadece dinleyeyim mi, birlikte mi düşünelim?”"
     },
     "water-water": {
       "name": "İki nehir",
       "text": "Sözsüz anlaşırsınız. Yine de ara sıra söyleyin.",
-      "ask": "Sana neyi sormuş olmamı isterdin?"
+      "ask": "Sana neyi sormuş olmamı isterdin?",
+      "snag": "Biriniz dibe inince ikiniz de kolayca inersiniz. Karşınızdakinin anlayacağına güvenince söylenmeyenler birikir.",
+      "try": "Bugünkü ruh hâlinizi hava durumu gibi anlatın, birer tane, ve bir isteğinizi ekleyin."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Uyum puanı çıkarmak yerine, bu sembolleri birbirinizin iletişim tarzını, duygusal sınırlarını ve anlaşmazlıkları çözme yöntemlerini konuşmak için açık diyalog aracı olarak kullanın.",
     "faq4_q": "Burç seçimlerim sunucuda kaydediliyor veya izleniyor mu?",
     "faq4_a": "Hayır. Tüm karşılaştırmalar yerel tarayıcınızda gerçekleşir. Doğum tarihleri veya burç seçimleri hiçbir harici sunucuya iletilmez."
+  },
+  "more": {
+    "title": "İkiniz hakkında biraz daha",
+    "snag": "Çatışabileceğiniz yer",
+    "pace": "Bir şeye karar verirken",
+    "try": "Bu hafta deneyin"
+  },
+  "pace": {
+    "cc": "İki burç da başlamayı sever. Sırayla öne geçmek işinizi kolaylaştırır.",
+    "cf": "Biriniz başlatır, biriniz sürdürür. Başlamadan önce nereye kadar gideceğinizi kararlaştırın.",
+    "cm": "Biriniz yönü belirler, biriniz uyum sağlar. Uyum sağlayana ne istediğini bir kez daha sorun.",
+    "ff": "İkiniz de kararınızı kolay değiştirmezsiniz. Önce ikiniz de vazgeçebileceğiniz bir şeyi söyleyin.",
+    "fm": "Biriniz olduğu gibi kalsın ister, biriniz değiştirmek ister. Tek bir şeyi sabitleyin, gerisini açık bırakın.",
+    "mm": "İki burç da duruma göre değişir. Son sözü kimin söyleyeceğini baştan seçin."
   }
 }

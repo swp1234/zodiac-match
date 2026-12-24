@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Deux flammes",
       "text": "Vous vous poussez en avant. Tout démarre vite, et quelqu’un doit apporter l’eau.",
-      "ask": "Qui dit stop quand nous allons trop vite tous les deux ?"
+      "ask": "Qui dit stop quand nous allons trop vite tous les deux ?",
+      "snag": "Vous voulez parler en premier tous les deux, et le ton monte. Quelqu’un peut gagner sans que personne ait écouté.",
+      "try": "Faites un pari amusant qui vous fait bouger. Le perdant offre le goûter."
     },
     "earth-fire": {
       "name": "Feu de camp",
       "text": "L’un allume, l’autre entretient. Le rythme change, la chaleur reste.",
-      "ask": "Quel rythme convient à chacun de nous ?"
+      "ask": "Quel rythme convient à chacun de nous ?",
+      "snag": "Le feu veut agir aujourd’hui, la terre veut d’abord se renseigner. Cela peut passer pour de la pression et de l’entêtement.",
+      "try": "Le côté feu choisit l’activité, le côté terre fixe la date et la liste."
     },
     "air-fire": {
       "name": "Vent et flamme",
       "text": "Les idées nourrissent le feu. Vos soirées finissent tard.",
-      "ask": "Laquelle de nos idées voulons-nous vraiment réaliser ?"
+      "ask": "Laquelle de nos idées voulons-nous vraiment réaliser ?",
+      "snag": "Parler est un plaisir, et les promesses s’accumulent. Celles qu’on ne tient pas finissent par blesser.",
+      "try": "Choisissez une chose dont vous ne faites que parler et réservez-la aujourd’hui."
     },
     "fire-water": {
       "name": "Vapeur",
       "text": "L’un bout, l’autre coule. Ensemble vous avancez, si personne ne surchauffe.",
-      "ask": "Qu’est-ce qui t’apaise après une dispute ?"
+      "ask": "Qu’est-ce qui t’apaise après une dispute ?",
+      "snag": "Le feu le dit tout de suite, l’eau bien plus tard. Chacun peut lire à sa façon le silence entre les deux.",
+      "try": "Après une dispute, fixez une heure pour en reparler et ne demandez rien avant."
     },
     "earth-earth": {
       "name": "Deux montagnes",
       "text": "Vous construisez lentement et ça tient. Laissez une fenêtre ouverte à la nouveauté.",
-      "ask": "Quelle nouveauté essayons-nous ce mois-ci ?"
+      "ask": "Quelle nouveauté essayons-nous ce mois-ci ?",
+      "snag": "Vous prenez sur vous tous les deux et laissez passer le moment. Le calme ne veut pas toujours dire que tout va bien.",
+      "try": "Oubliez l’adresse habituelle et mangez là où vous n’êtes jamais allés, ni l’un ni l’autre."
     },
     "air-earth": {
       "name": "Cerf-volant sur un champ",
       "text": "L’un vole, l’autre tient le fil. Vous avez plus besoin l’un de l’autre qu’il n’y paraît.",
-      "ask": "Quand veux-tu être libre, et quand me veux-tu près de toi ?"
+      "ask": "Quand veux-tu être libre, et quand me veux-tu près de toi ?",
+      "snag": "L’air parle de possibilités, la terre entend des promesses. « Un jour » peut avoir deux sens.",
+      "try": "Notez trois idées et donnez une date à une seule."
     },
     "earth-water": {
       "name": "Jardin après la pluie",
       "text": "L’un donne la forme, l’autre la vie. L’attention discrète pousse bien ici.",
-      "ask": "Quel petit geste te montre que tu comptes ?"
+      "ask": "Quel petit geste te montre que tu comptes ?",
+      "snag": "Vous prenez soin l’un de l’autre et remettez à plus tard l’aveu de la fatigue. Quand l’aide devient normale, les mercis se font rares.",
+      "try": "Citez une petite chose que l’autre a faite aujourd’hui et dites merci."
     },
     "air-air": {
       "name": "Deux brises",
       "text": "La conversation ne finit jamais. Décidez une chose avant de changer de sujet.",
-      "ask": "De quoi avons-nous parlé sans jamais décider ?"
+      "ask": "De quoi avons-nous parlé sans jamais décider ?",
+      "snag": "On demande un ressenti, on reçoit un avis. Certains jours, beaucoup de mots et peu d’émotions entendues.",
+      "try": "Laissez les téléphones, marchez 20 minutes et ne parlez que de votre humeur."
     },
     "air-water": {
       "name": "Vent de mer",
       "text": "L’un remue, l’autre approfondit. Une blague légère allège une journée lourde.",
-      "ask": "Comment savoir que tu veux parler sérieusement ?"
+      "ask": "Comment savoir que tu veux parler sérieusement ?",
+      "snag": "L’eau raconte ce qu’elle ressent, l’air peut proposer une solution. Une blague donne parfois l’impression de minimiser.",
+      "try": "Avant d’écouter, demandez : « Tu veux que j’écoute, ou qu’on y réfléchisse ensemble ? »"
     },
     "water-water": {
       "name": "Deux rivières",
       "text": "Vous vous comprenez sans mots. Dites-le quand même, parfois.",
-      "ask": "Qu’aurais-tu aimé que je te demande ?"
+      "ask": "Qu’aurais-tu aimé que je te demande ?",
+      "snag": "Quand l’un coule, vous coulez facilement tous les deux. Vous comptez sur l’autre pour deviner, et le non-dit s’accumule.",
+      "try": "Décrivez votre humeur du jour comme une météo, chacun la sienne, et ajoutez une envie."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Plutôt que d'attribuer un score de compatibilité, utilisez ces archétypes comme des amorces pour dialoguer ouvertement sur vos attentes, vos limites et la réparation après un conflit.",
     "faq4_q": "Mes sélections de signes sont-elles enregistrées ?",
     "faq4_a": "Non. Toutes les interactions s'exécutent localement dans votre navigateur. Aucune date de naissance ou sélection n'est transmise ni conservée sur des serveurs externes."
+  },
+  "more": {
+    "title": "Encore un peu sur vous deux",
+    "snag": "Là où ça peut coincer",
+    "pace": "Quand il faut décider",
+    "try": "À essayer cette semaine"
+  },
+  "pace": {
+    "cc": "Les deux signes aiment commencer. Menez à tour de rôle, ce sera plus simple.",
+    "cf": "L’un commence, l’autre fait durer. Avant de vous lancer, décidez jusqu’où vous allez.",
+    "cm": "L’un donne la direction, l’autre s’adapte. Demandez encore une fois ce que veut celui qui s’adapte.",
+    "ff": "Vous changez difficilement d’avis tous les deux. Commencez par dire chacun une chose sur laquelle vous pouvez céder.",
+    "fm": "L’un veut garder les choses telles quelles, l’autre veut changer. Fixez un seul point et laissez le reste ouvert.",
+    "mm": "Les deux signes changent selon la situation. Choisissez d’avance qui aura le dernier mot."
   }
 }

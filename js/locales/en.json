@@ -67,52 +67,72 @@
     "fire-fire": {
       "name": "Two flames",
       "text": "You push each other to go. Things start fast, and somebody has to bring water.",
-      "ask": "Who says stop when we both go too fast?"
+      "ask": "Who says stop when we both go too fast?",
+      "snag": "You both want to speak first, so voices rise. Someone may win while nobody has listened.",
+      "try": "Make a playful bet that gets you moving. The loser buys the snacks."
     },
     "earth-fire": {
       "name": "Campfire",
       "text": "One lights it, one keeps it burning. The pace differs, the warmth stays.",
-      "ask": "What pace feels right for each of us?"
+      "ask": "What pace feels right for each of us?",
+      "snag": "Fire wants to do it today, and earth wants to look into it first. It can come across as pushing and stubbornness.",
+      "try": "Let the fire side pick what to do and the earth side set the date and the list."
     },
     "air-fire": {
       "name": "Wind and flame",
       "text": "Ideas make the fire bigger. Evenings with you two run late.",
-      "ask": "Which of our ideas do we really want to do?"
+      "ask": "Which of our ideas do we really want to do?",
+      "snag": "Talking is fun, so promises pile up easily. The ones you do not keep start to hurt.",
+      "try": "Pick one thing you only ever talk about and book it today."
     },
     "fire-water": {
       "name": "Steam",
       "text": "One boils, one flows. Together you move things, if nobody overheats.",
-      "ask": "What helps you cool down after an argument?"
+      "ask": "What helps you cool down after an argument?",
+      "snag": "Fire says it at once, and water says it much later. You may each read the silence in between differently.",
+      "try": "After an argument, agree on a time to talk again and ask nothing until then."
     },
     "earth-earth": {
       "name": "Two mountains",
       "text": "You build slowly and it holds. Leave a window open for something new.",
-      "ask": "What new thing shall we try this month?"
+      "ask": "What new thing shall we try this month?",
+      "snag": "You both hold back until the moment has passed. Quiet does not always mean fine.",
+      "try": "Skip your usual place and have one meal somewhere neither of you has been."
     },
     "air-earth": {
       "name": "Kite over a field",
       "text": "One flies, one holds the string. You need each other more than it looks.",
-      "ask": "When do you want freedom, and when do you want me near?"
+      "ask": "When do you want freedom, and when do you want me near?",
+      "snag": "Air talks about possibilities, and earth hears promises. “Someday” can mean two different things.",
+      "try": "Write down three ideas and put a date on only one."
     },
     "earth-water": {
       "name": "Garden after rain",
       "text": "One gives shape, one gives life. Quiet care grows well here.",
-      "ask": "What small act makes you feel cared for?"
+      "ask": "What small act makes you feel cared for?",
+      "snag": "You look after each other and put off saying you are tired. When help becomes normal, thanks get rarer.",
+      "try": "Name one small thing the other person did today and say thank you for it."
     },
     "air-air": {
       "name": "Two breezes",
       "text": "The talk never ends. Decide one thing before you change the subject.",
-      "ask": "What have we talked about but never decided?"
+      "ask": "What have we talked about but never decided?",
+      "snag": "Ask for a feeling and you may get an opinion. Some days are full of words, yet the feelings go unheard.",
+      "try": "Leave your phones, walk for 20 minutes, and talk only about how you feel."
     },
     "air-water": {
       "name": "Sea wind",
       "text": "One stirs, one deepens. A light joke can lift a heavy day.",
-      "ask": "How can I tell that you need to be serious?"
+      "ask": "How can I tell that you need to be serious?",
+      "snag": "Water shares a feeling, and air may offer a fix. A joke can sound like not taking it seriously.",
+      "try": "Before listening, ask first: “Do you want me to listen, or to think it through with you?”"
     },
     "water-water": {
       "name": "Two rivers",
       "text": "You understand without words. Say it anyway, now and then.",
-      "ask": "What do you wish I had asked you?"
+      "ask": "What do you wish I had asked you?",
+      "snag": "When one of you sinks, you both sink easily. Things pile up unsaid because you trust the other to notice.",
+      "try": "Describe today’s mood as weather, one each, and add one thing you would like."
     }
   },
   "result": {
@@ -162,5 +182,19 @@
     "faq3_a": "Rather than evaluating compatibility scores, use the symbolic archetypes as conversational prompts to discuss communication habits, emotional boundaries, and conflict resolution openly.",
     "faq4_q": "Are my zodiac selections stored or tracked?",
     "faq4_a": "No. All sign comparisons run entirely client-side in your local browser. No birth dates, sign selections, or interpersonal queries are ever sent to external servers or logged."
+  },
+  "more": {
+    "title": "A little more about you two",
+    "snag": "Where you may clash",
+    "pace": "When you decide something",
+    "try": "Try this week"
+  },
+  "pace": {
+    "cc": "Both signs like to start things. Take turns leading and it gets easier.",
+    "cf": "One of you starts, and one keeps it going. Agree on how far you will take it before you begin.",
+    "cm": "One of you sets the direction, and one adapts as you go. Ask once more what the adapting one wants.",
+    "ff": "Neither of you changes a decision easily. Each of you can start by naming one thing you could give up.",
+    "fm": "One of you wants to keep things as they are, and one wants to change them. Fix one thing that must stay and leave the rest open.",
+    "mm": "Both signs change with the situation. Choose in advance who makes the final call."
   }
 }

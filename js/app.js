@@ -6,6 +6,8 @@
     libra: "air", scorpio: "water", sagittarius: "fire", capricorn: "earth", aquarius: "air", pisces: "water",
   };
   const IDS = Object.keys(SIGNS);
+  // Old zodiac lore also splits the signs into starters (c), holders (f) and changers (m), in this repeating order.
+  const paceOf = sign => "cfm"[IDS.indexOf(sign) % 3];
   const ALLOWED_SURFACES = new Set(["direct", "zh_zodiac_guide_primary"]);
   const HOME = "https://dopabrain.com/zodiac-match/";
   const $ = id => document.getElementById(id);
@@ -82,6 +84,9 @@
     $("pair-text").textContent = t(`pairs.${key}.text`);
     $("people").replaceChildren(person(0), person(1));
     $("pair-question").textContent = t(`pairs.${key}.ask`);
+    $("pair-pace").textContent = t(`pace.${picked.map(paceOf).sort().join("")}`);
+    $("pair-snag").textContent = t(`pairs.${key}.snag`);
+    $("pair-try").textContent = t(`pairs.${key}.try`);
   }
   function show(result) {
     $("selection-screen").hidden = result;
