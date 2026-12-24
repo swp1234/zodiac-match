@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Tes Kecocokan Zodiak - 12 Zodiak Gratis | DopaBrain",
-    "description": "Kecocokan zodiak: ketuk dua zodiak dan lihat kata cerita lama."
+    "description": "Kecocokan zodiak: ketuk dua zodiak dan lihat apa kata cerita lama."
   },
   "app": {
     "title": "Kecocokan zodiak",
@@ -55,8 +55,8 @@
     "gemini": "Kirim tautan lucu itu. Jaga obrolan tetap jalan.",
     "cancer": "Tanya bagaimana harinya, lalu tunggu jawabannya.",
     "leo": "Ucapkan terima kasih dengan jelas.",
-    "virgo": "Bicara tepat. “Jam enam” lebih mudah daripada “sebentar”.",
-    "libra": "Tawarkan dua pilihan, jangan “terserah?”.",
+    "virgo": "Bicaralah dengan jelas. “Jam enam” lebih mudah daripada “sebentar”.",
+    "libra": "Tawarkan dua pilihan, jangan cuma bertanya “terserah?”.",
     "scorpio": "Jujur sejak awal. Kebenaran kecil sekarang lebih ringan.",
     "sagittarius": "Sisakan satu hari tanpa rencana.",
     "capricorn": "Tepati waktu yang disepakati.",
@@ -96,7 +96,7 @@
     },
     "earth-water": {
       "name": "Kebun setelah hujan",
-      "text": "Yang satu memberi bentuk, yang lain memberi hidup. Perhatian yang tenang tumbuh subur.",
+      "text": "Yang satu memberi bentuk, yang lain memberi kehidupan. Perhatian yang tenang tumbuh subur.",
       "ask": "Tindakan kecil apa yang membuatmu merasa disayang?"
     },
     "air-air": {
@@ -106,7 +106,7 @@
     },
     "air-water": {
       "name": "Angin laut",
-      "text": "Yang satu menggoyang, yang lain memperdalam. Lelucon ringan bisa mengangkat hari yang berat.",
+      "text": "Yang satu membuat riak, yang lain memperdalam. Lelucon ringan bisa mengangkat hari yang berat.",
       "ask": "Bagaimana aku tahu kamu ingin bicara serius?"
     },
     "water-water": {
@@ -128,7 +128,7 @@
   "share": {
     "button": "Kirim ke teman",
     "title": "Kecocokan zodiak",
-    "text": "Kecocokan zodiak: ketuk dua zodiak dan lihat kata cerita lama.",
+    "text": "Kecocokan zodiak: ketuk dua zodiak dan lihat apa kata cerita lama.",
     "copied": "Tersalin!",
     "error": "Tautan tidak tersalin. Salin alamat dari peramban.",
     "save": "Simpan sebagai gambar",
@@ -161,6 +161,6 @@
     "faq3_q": "Bagaimana cara memanfaatkan kartu zodiak secara konstruktif?",
     "faq3_a": "Alih-alih mencari skor kecocokan, gunakan arketipe simbolis ini sebagai pemicu obrolan untuk mendiskusikan gaya komunikasi, batasan emosional, dan rekonsiliasi saat terjadi kesalahpahaman.",
     "faq4_q": "Apakah pilihan zodiak saya disimpan di server?",
-    "faq4_a": "Tidak sama sekali. Semua pemrosesan berlangsung sepenuhnya di peramban lokal Anda. Tidak ada tanggal lahir atau riwayat pilihan yang dikirim ke server luar."
+    "faq4_a": "Tidak sama sekali. Semua pemrosesan berlangsung sepenuhnya di perambanmu sendiri. Tidak ada tanggal lahir atau riwayat pilihan yang dikirim ke server luar."
   }
 }

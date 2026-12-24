@@ -12,7 +12,7 @@
     "them": "O",
     "first": "Burcunuza dokunun",
     "second": "Şimdi onun burcuna dokunun",
-    "again": "Başka iki burç seç",
+    "again": "Başka iki burç seçin",
     "question": "İkiniz için bir soru"
   },
   "zodiac": {
@@ -71,7 +71,7 @@
     },
     "earth-fire": {
       "name": "Kamp ateşi",
-      "text": "Biri yakar, diğeri söndürmez. Hız değişir, sıcaklık kalır.",
+      "text": "Biri yakar, diğeri söndürmez. Hızınız farklı, sıcaklığınız aynı.",
       "ask": "Her birimize hangi hız iyi geliyor?"
     },
     "air-fire": {
@@ -91,7 +91,7 @@
     },
     "air-earth": {
       "name": "Tarlanın üstünde uçurtma",
-      "text": "Biri uçar, diğeri ipi tutar. Göründüğünden çok ihtiyacınız var birbirinize.",
+      "text": "Biri uçar, diğeri ipi tutar. Birbirinize göründüğünden daha çok ihtiyacınız var.",
       "ask": "Ne zaman özgürlük, ne zaman beni yanında istersin?"
     },
     "earth-water": {
@@ -123,10 +123,10 @@
   "boundary": {
     "title": "İlişki verileri ne buldu?",
     "body": "66.063 evliliği inceleyen İsveç kayıt çalışması, astrolojik açıdan uygun çiftlerin daha sık evlendiğine veya daha düşük boşanma riski taşıdığına dair tutarlı kanıt bulmadı.",
-    "source": "Açık çalışmayı oku"
+    "source": "Açık çalışmayı okuyun"
   },
   "share": {
-    "button": "Arkadaşına gönder",
+    "button": "Arkadaşınıza gönderin",
     "title": "Burç uyumu",
     "text": "Burç uyumu: iki burca dokunun, eski hikâyelerin ne dediğini görün.",
     "copied": "Kopyalandı!",
@@ -153,9 +153,9 @@
     "theme": "Açık veya koyu yap"
   },
   "about": {
-    "title": "Burç Folklorü ve İlişki Bilimi",
+    "title": "Burç Folkloru ve İlişki Bilimi",
     "faq1_q": "Astroloji modern ilişkilerde uyumu belirler mi?",
-    "faq1_a": "66.063 evliliği inceleyen İsveç nüfus kayıtları araştırması dahil ampirik çalışmalar, burçlar ile evlilik süresi veya boşanma oranları arasında hiçbir istatistiksel ilişki bulamamıştır. Burçlar tahminsel bilim değil, kültürel anlatı sembolleridir.",
+    "faq1_a": "66.063 evliliği inceleyen İsveç nüfus kayıtları araştırması dahil ampirik çalışmalar, burçlar ile evlilik süresi veya boşanma oranları arasında hiçbir istatistiksel ilişki bulamamıştır. Burçlar öngörü bilimi değil, kültürel anlatı sembolleridir.",
     "faq2_q": "Burç uyumu açıklamaları neden bu kadar isabetli hissettirir?",
     "faq2_a": "Bu durum Barnum-Forer etkisi ve doğrulama yanlılığından kaynaklanır: herkese uyabilecek genel kişilik tanımları sembolik bir kılıfla sunulduğunda kişiye özelmiş gibi algılanır.",
     "faq3_q": "Burç sohbet kartları nasıl yapıcı bir şekilde kullanılabilir?",

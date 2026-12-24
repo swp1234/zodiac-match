@@ -55,9 +55,9 @@
     "gemini": "Envoyez ce lien drôle. Faites durer la conversation.",
     "cancer": "Demandez comment était la journée et attendez la réponse.",
     "leo": "Dites merci à voix haute.",
-    "virgo": "Soyez précis. « À six heures » vaut mieux que « bientôt ».",
-    "libra": "Proposez deux choix au lieu de « n’importe quoi ? ».",
-    "scorpio": "Soyez franc tôt. Une petite vérité aujourd’hui pèse moins.",
+    "virgo": "Donnez des détails précis. « À six heures » vaut mieux que « bientôt ».",
+    "libra": "Proposez deux choix au lieu de « comme tu veux ».",
+    "scorpio": "Dites la vérité tôt. Petite aujourd’hui, elle pèse moins.",
     "sagittarius": "Laissez un jour sans plan.",
     "capricorn": "Respectez l’heure prévue.",
     "aquarius": "Laissez de l’espace, puis revenez avec une question.",
@@ -126,7 +126,7 @@
     "source": "Lire l'étude ouverte"
   },
   "share": {
-    "button": "Envoyer à un ami",
+    "button": "Envoyer à quelqu’un",
     "title": "Compatibilité des signes",
     "text": "Compatibilité des signes : touchez deux signes et voyez ce qu’en disent les vieilles histoires.",
     "copied": "Copié !",
@@ -153,7 +153,7 @@
     "theme": "Clair ou sombre"
   },
   "about": {
-    "title": "Folklore Zodiacal vs Science Relationnelle",
+    "title": "Folklore du zodiaque et science des relations",
     "faq1_q": "L'astrologie détermine-t-elle la compatibilité des couples modernes ?",
     "faq1_a": "Les études empiriques, notamment celle sur les registres suédois portant sur 66 063 mariages, n'ont révélé aucune corrélation statistique entre les signes solaires et la longévité du mariage ou le divorce. Les signes sont des archétypes symboliques, non une science prédictive.",
     "faq2_q": "Pourquoi les descriptions de signes semblent-elles si précises ?",
