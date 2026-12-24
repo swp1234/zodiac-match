@@ -1,12 +1,12 @@
 {
-    "name": "Zodiac Pair Conversation Cards",
-    "short_name": "Zodiac Pair Cards",
-    "description": "Turn two zodiac symbols into score-free relationship questions with visible evidence limits.",
+    "name": "Zodiac match",
+    "short_name": "Zodiac match",
+    "description": "Tap two signs and see how the old stories pair them.",
     "start_url": "./index.html",
     "scope": "./",
     "display": "standalone",
-    "background_color": "#100b1d",
-    "theme_color": "#241743",
+    "background_color": "#12243A",
+    "theme_color": "#12243A",
     "orientation": "portrait-primary",
     "icons": [
         {
@@ -22,6 +22,9 @@
             "purpose": "any"
         }
     ],
-    "categories": ["education", "entertainment"],
+    "categories": [
+        "education",
+        "entertainment"
+    ],
     "prefer_related_applications": false
 }

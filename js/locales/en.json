@@ -1,25 +1,19 @@
 {
   "meta": {
-    "title": "Zodiac Pair Conversation Cards | Culture, Not a Score",
-    "description": "Choose two sun signs for a private, score-free conversation card with the evidence boundary visible."
+    "title": "Zodiac match | DopaBrain",
+    "description": "Zodiac match: tap two signs and see how the old stories pair them."
   },
   "app": {
-    "eyebrow": "Western astrology folklore · not relationship science",
-    "title": "Zodiac Pair Conversation Cards",
-    "subtitle": "Choose two sun signs and turn the symbols into questions—without a compatibility score."
+    "title": "Zodiac match",
+    "subtitle": "Tap two signs and see how the old stories say they get along."
   },
-  "boundary": {
-    "title": "What relationship data found",
-    "body": "A Swedish register study of 66,063 marriages found no consistent evidence that astrologically favored pairs married more often or had a lower divorce risk.",
-    "source": "Read the open study"
-  },
-  "selection": {
-    "title": "Choose two sun signs",
-    "desc": "Your choices stay in this browser. We do not send signs, birth dates or pair results to analytics.",
-    "first": "First sign",
-    "second": "Second sign",
-    "placeholder": "Choose a sign",
-    "open": "Open conversation card"
+  "pick": {
+    "you": "You",
+    "them": "Them",
+    "first": "Tap your sign",
+    "second": "Now tap their sign",
+    "again": "Pick two other signs",
+    "question": "A question for the two of you"
   },
   "zodiac": {
     "aries": "Aries",
@@ -41,48 +35,122 @@
     "air": "Air",
     "water": "Water"
   },
+  "traits": {
+    "aries": "Starts first and says it straight.",
+    "taurus": "Takes time and stays loyal.",
+    "gemini": "Asks everything and jumps between ideas.",
+    "cancer": "Remembers small things and cares for people.",
+    "leo": "Warms up a room and gives freely.",
+    "virgo": "Notices details and fixes what is broken.",
+    "libra": "Weighs both sides and keeps the peace.",
+    "scorpio": "Feels deeply and keeps secrets well.",
+    "sagittarius": "Wants to see what is over the next hill.",
+    "capricorn": "Makes a plan and finishes it.",
+    "aquarius": "Thinks in an unusual way and values freedom.",
+    "pisces": "Imagines a lot and picks up moods."
+  },
+  "tips": {
+    "aries": "Answer quickly, even if the answer is “later”.",
+    "taurus": "Do not rush. Say what will change before it changes.",
+    "gemini": "Send the funny link. Keep the talk moving.",
+    "cancer": "Ask how the day went, and wait for the answer.",
+    "leo": "Say thank you out loud.",
+    "virgo": "Be exact. “Soon” is hard, “at six” is easy.",
+    "libra": "Offer two choices instead of asking “anything?”.",
+    "scorpio": "Be honest early. A small truth now beats a big one later.",
+    "sagittarius": "Leave one day without a plan.",
+    "capricorn": "Keep the time you agreed on.",
+    "aquarius": "Give space, then come back with a question.",
+    "pisces": "Speak softly first, solve it second."
+  },
+  "pairs": {
+    "fire-fire": {
+      "name": "Two flames",
+      "text": "You push each other to go. Things start fast, and somebody has to bring water.",
+      "ask": "Who says stop when we both go too fast?"
+    },
+    "earth-fire": {
+      "name": "Campfire",
+      "text": "One lights it, one keeps it burning. The pace differs, the warmth stays.",
+      "ask": "What pace feels right for each of us?"
+    },
+    "air-fire": {
+      "name": "Wind and flame",
+      "text": "Ideas make the fire bigger. Evenings with you two run late.",
+      "ask": "Which of our ideas do we really want to do?"
+    },
+    "fire-water": {
+      "name": "Steam",
+      "text": "One boils, one flows. Together you move things, if nobody overheats.",
+      "ask": "What helps you cool down after an argument?"
+    },
+    "earth-earth": {
+      "name": "Two mountains",
+      "text": "You build slowly and it holds. Leave a window open for something new.",
+      "ask": "What new thing shall we try this month?"
+    },
+    "air-earth": {
+      "name": "Kite over a field",
+      "text": "One flies, one holds the string. You need each other more than it looks.",
+      "ask": "When do you want freedom, and when do you want me near?"
+    },
+    "earth-water": {
+      "name": "Garden after rain",
+      "text": "One gives shape, one gives life. Quiet care grows well here.",
+      "ask": "What small act makes you feel cared for?"
+    },
+    "air-air": {
+      "name": "Two breezes",
+      "text": "The talk never ends. Decide one thing before you change the subject.",
+      "ask": "What have we talked about but never decided?"
+    },
+    "air-water": {
+      "name": "Sea wind",
+      "text": "One stirs, one deepens. A light joke can lift a heavy day.",
+      "ask": "How can I tell that you need to be serious?"
+    },
+    "water-water": {
+      "name": "Two rivers",
+      "text": "You understand without words. Say it anyway, now and then.",
+      "ask": "What do you wish I had asked you?"
+    }
+  },
   "result": {
-    "label": "Cultural symbols, not a verdict",
-    "pair_title": "{first} × {second}",
-    "elements": "Traditional elements: {first} × {second}",
     "boundary": "No score can tell whether two people will communicate well, feel safe, or stay together. Use your real experiences instead.",
-    "prompt1_title": "Expectations",
-    "prompt1_body": "What does each person need to feel respected, and have you said it clearly?",
-    "prompt2_title": "Tension",
-    "prompt2_body": "When you disagree, what behavior helps the conversation stay safe and specific?",
-    "prompt3_title": "Repair",
-    "prompt3_body": "What is one small action each person can take after a misunderstanding?",
-    "evidence_title": "Evidence boundary",
-    "evidence_body": "Sun-sign pairings did not consistently predict marriage choice or divorce in the large register study. A separate cross-cultural study found little support for sun signs predicting measured personality.",
     "source_relationship": "Marriage and divorce study",
     "source_personality": "Personality study"
   },
-  "common": {
-    "back": "Choose another pair"
+  "boundary": {
+    "title": "What relationship data found",
+    "body": "A Swedish register study of 66,063 marriages found no consistent evidence that astrologically favored pairs married more often or had a lower divorce risk.",
+    "source": "Read the open study"
   },
   "share": {
-    "button": "Share the question card",
-    "title": "Zodiac Pair Conversation Cards",
-    "text": "Turn zodiac folklore into real relationship questions—without a compatibility score.",
-    "success": "Shared without including either sign.",
-    "copied": "Link copied without including either sign.",
-    "error": "Sharing was not available. Please copy the page address."
+    "button": "Send to a friend",
+    "title": "Zodiac match",
+    "text": "Zodiac match: tap two signs and see how the old stories pair them.",
+    "copied": "Copied!",
+    "error": "The link was not copied. Copy the address from your browser.",
+    "save": "Save as a picture",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close"
   },
-  "related": {
-    "title": "Continue with a measurable activity",
-    "iq": "10-Puzzle Challenge",
-    "iq_desc": "Solve without a timer",
-    "tarot": "Daily Tarot",
-    "tarot_desc": "Draw today's card",
+  "next": {
+    "title": "Try one of these next",
+    "tarot": "Daily Tarot Reading",
+    "tarot_line": "Three cards for today",
+    "soul": "Soul Age Test",
     "attachment": "Attachment Style",
-    "attachment_desc": "Explore relationship patterns"
+    "love": "MBTI Love Match"
   },
   "footer": {
     "privacy": "Privacy",
     "home": "DopaBrain home"
   },
   "accessibility": {
-    "skip": "Skip to the main content"
+    "skip": "Skip to the main content",
+    "lang": "Change language",
+    "theme": "Switch light or dark"
   },
   "about": {
     "title": "Zodiac Folklore vs Relationship Science",

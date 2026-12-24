@@ -1,25 +1,19 @@
 {
   "meta": {
-    "title": "Cartes de dialogue des signes | Culture, pas un score",
-    "description": "Choisissez deux signes solaires pour une carte privée sans score, avec les limites des preuves visibles."
+    "title": "Compatibilité des signes | DopaBrain",
+    "description": "Compatibilité des signes : touchez deux signes et voyez ce qu’en disent les vieilles histoires."
   },
   "app": {
-    "eyebrow": "Folklore astrologique occidental · pas une science des relations",
-    "title": "Cartes de dialogue des signes",
-    "subtitle": "Transformez deux signes solaires en vraies questions, sans score de compatibilité."
+    "title": "Compatibilité des signes",
+    "subtitle": "Touchez deux signes et voyez comment les vieilles histoires les assemblent."
   },
-  "boundary": {
-    "title": "Ce que montrent les données",
-    "body": "Une étude suédoise portant sur 66 063 mariages n'a trouvé aucune preuve cohérente que les couples favorisés par l'astrologie se marient plus souvent ou divorcent moins.",
-    "source": "Lire l'étude ouverte"
-  },
-  "selection": {
-    "title": "Choisissez deux signes solaires",
-    "desc": "Vos choix restent dans ce navigateur. Aucun signe, date de naissance ou résultat de paire n'est envoyé à Analytics.",
-    "first": "Premier signe",
-    "second": "Deuxième signe",
-    "placeholder": "Choisir un signe",
-    "open": "Ouvrir la carte de dialogue"
+  "pick": {
+    "you": "Vous",
+    "them": "L’autre",
+    "first": "Touchez votre signe",
+    "second": "Maintenant, touchez l’autre signe",
+    "again": "Choisir deux autres signes",
+    "question": "Une question pour vous deux"
   },
   "zodiac": {
     "aries": "Bélier",
@@ -41,48 +35,122 @@
     "air": "Air",
     "water": "Eau"
   },
+  "traits": {
+    "aries": "Commence en premier et parle franchement.",
+    "taurus": "Prend son temps et reste loyal.",
+    "gemini": "Demande tout et saute d’idée en idée.",
+    "cancer": "Retient les petites choses et prend soin des autres.",
+    "leo": "Réchauffe la pièce et donne sans compter.",
+    "virgo": "Voit les détails et répare ce qui est cassé.",
+    "libra": "Pèse les deux côtés et garde la paix.",
+    "scorpio": "Ressent fort et garde bien les secrets.",
+    "sagittarius": "Veut voir ce qu’il y a derrière la colline.",
+    "capricorn": "Fait un plan et le termine.",
+    "aquarius": "Pense autrement et tient à sa liberté.",
+    "pisces": "Imagine beaucoup et sent les humeurs."
+  },
+  "tips": {
+    "aries": "Répondez vite, même si c’est « plus tard ».",
+    "taurus": "Ne pressez pas. Prévenez avant un changement.",
+    "gemini": "Envoyez ce lien drôle. Faites durer la conversation.",
+    "cancer": "Demandez comment était la journée et attendez la réponse.",
+    "leo": "Dites merci à voix haute.",
+    "virgo": "Soyez précis. « À six heures » vaut mieux que « bientôt ».",
+    "libra": "Proposez deux choix au lieu de « n’importe quoi ? ».",
+    "scorpio": "Soyez franc tôt. Une petite vérité aujourd’hui pèse moins.",
+    "sagittarius": "Laissez un jour sans plan.",
+    "capricorn": "Respectez l’heure prévue.",
+    "aquarius": "Laissez de l’espace, puis revenez avec une question.",
+    "pisces": "Parlez doucement d’abord, réglez ensuite."
+  },
+  "pairs": {
+    "fire-fire": {
+      "name": "Deux flammes",
+      "text": "Vous vous poussez en avant. Tout démarre vite, et quelqu’un doit apporter l’eau.",
+      "ask": "Qui dit stop quand nous allons trop vite tous les deux ?"
+    },
+    "earth-fire": {
+      "name": "Feu de camp",
+      "text": "L’un allume, l’autre entretient. Le rythme change, la chaleur reste.",
+      "ask": "Quel rythme convient à chacun de nous ?"
+    },
+    "air-fire": {
+      "name": "Vent et flamme",
+      "text": "Les idées nourrissent le feu. Vos soirées finissent tard.",
+      "ask": "Laquelle de nos idées voulons-nous vraiment réaliser ?"
+    },
+    "fire-water": {
+      "name": "Vapeur",
+      "text": "L’un bout, l’autre coule. Ensemble vous avancez, si personne ne surchauffe.",
+      "ask": "Qu’est-ce qui t’apaise après une dispute ?"
+    },
+    "earth-earth": {
+      "name": "Deux montagnes",
+      "text": "Vous construisez lentement et ça tient. Laissez une fenêtre ouverte à la nouveauté.",
+      "ask": "Quelle nouveauté essayons-nous ce mois-ci ?"
+    },
+    "air-earth": {
+      "name": "Cerf-volant sur un champ",
+      "text": "L’un vole, l’autre tient le fil. Vous avez plus besoin l’un de l’autre qu’il n’y paraît.",
+      "ask": "Quand veux-tu être libre, et quand me veux-tu près de toi ?"
+    },
+    "earth-water": {
+      "name": "Jardin après la pluie",
+      "text": "L’un donne la forme, l’autre la vie. L’attention discrète pousse bien ici.",
+      "ask": "Quel petit geste te montre que tu comptes ?"
+    },
+    "air-air": {
+      "name": "Deux brises",
+      "text": "La conversation ne finit jamais. Décidez une chose avant de changer de sujet.",
+      "ask": "De quoi avons-nous parlé sans jamais décider ?"
+    },
+    "air-water": {
+      "name": "Vent de mer",
+      "text": "L’un remue, l’autre approfondit. Une blague légère allège une journée lourde.",
+      "ask": "Comment savoir que tu veux parler sérieusement ?"
+    },
+    "water-water": {
+      "name": "Deux rivières",
+      "text": "Vous vous comprenez sans mots. Dites-le quand même, parfois.",
+      "ask": "Qu’aurais-tu aimé que je te demande ?"
+    }
+  },
   "result": {
-    "label": "Symboles culturels, pas un verdict",
-    "pair_title": "{first} × {second}",
-    "elements": "Éléments traditionnels : {first} × {second}",
     "boundary": "Aucun score ne dit si deux personnes communiqueront bien, se sentiront en sécurité ou resteront ensemble. Appuyez-vous sur vos expériences.",
-    "prompt1_title": "Attentes",
-    "prompt1_body": "De quoi chacun a-t-il besoin pour se sentir respecté, et l'avez-vous dit clairement ?",
-    "prompt2_title": "Tension",
-    "prompt2_body": "En cas de désaccord, quel comportement garde la conversation sûre et précise ?",
-    "prompt3_title": "Réparation",
-    "prompt3_body": "Quelle petite action chacun peut-il faire après un malentendu ?",
-    "evidence_title": "Limite des preuves",
-    "evidence_body": "Dans la grande étude, les paires de signes ne prédisaient pas de façon cohérente le choix du conjoint ou le divorce. Une autre étude interculturelle soutient peu la prédiction de la personnalité mesurée.",
     "source_relationship": "Étude mariage et divorce",
     "source_personality": "Étude de personnalité"
   },
-  "common": {
-    "back": "Choisir une autre paire"
+  "boundary": {
+    "title": "Ce que montrent les données",
+    "body": "Une étude suédoise portant sur 66 063 mariages n'a trouvé aucune preuve cohérente que les couples favorisés par l'astrologie se marient plus souvent ou divorcent moins.",
+    "source": "Lire l'étude ouverte"
   },
   "share": {
-    "button": "Partager la carte de questions",
-    "title": "Cartes de dialogue des signes",
-    "text": "Transformez le folklore du zodiaque en vraies questions relationnelles, sans score.",
-    "success": "Partagé sans inclure les signes choisis.",
-    "copied": "Lien copié sans inclure les signes choisis.",
-    "error": "Partage indisponible. Copiez l'adresse de la page."
+    "button": "Envoyer à un ami",
+    "title": "Compatibilité des signes",
+    "text": "Compatibilité des signes : touchez deux signes et voyez ce qu’en disent les vieilles histoires.",
+    "copied": "Copié !",
+    "error": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer"
   },
-  "related": {
-    "title": "Continuer avec une activité mesurable",
-    "iq": "Défi de 10 énigmes",
-    "iq_desc": "Résoudre sans chrono",
-    "tarot": "Tarot du Jour",
-    "tarot_desc": "Tirez votre carte du jour",
+  "next": {
+    "title": "Essayez ensuite",
+    "tarot": "Lecture de Tarot Quotidienne",
+    "tarot_line": "Trois cartes pour aujourd’hui",
+    "soul": "Test d'Âge de l'Âme",
     "attachment": "Style d'Attachement",
-    "attachment_desc": "Explorez vos schémas relationnels"
+    "love": "Test Amour MBTI"
   },
   "footer": {
     "privacy": "Confidentialité",
     "home": "Accueil DopaBrain"
   },
   "accessibility": {
-    "skip": "Aller au contenu principal"
+    "skip": "Aller au contenu principal",
+    "lang": "Changer de langue",
+    "theme": "Clair ou sombre"
   },
   "about": {
     "title": "Folklore Zodiacal vs Science Relationnelle",

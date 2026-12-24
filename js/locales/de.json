@@ -1,25 +1,19 @@
 {
   "meta": {
-    "title": "Sternzeichen-Paarkarten | Kultur statt Punktzahl",
-    "description": "Wähle zwei Sonnenzeichen für eine private Gesprächskarte ohne Bewertung und mit sichtbarer Evidenzgrenze."
+    "title": "Welche Sternzeichen passen? | DopaBrain",
+    "description": "Sternzeichen: Tippe auf zwei Zeichen und sieh, was alte Geschichten erzählen."
   },
   "app": {
-    "eyebrow": "Westliche Astrologie-Folklore · keine Beziehungswissenschaft",
-    "title": "Sternzeichen-Paarkarten",
-    "subtitle": "Mach aus zwei Sonnenzeichen echte Fragen – ohne Kompatibilitätswert."
+    "title": "Welche Sternzeichen passen?",
+    "subtitle": "Tippe auf zwei Zeichen und sieh, wie sie in alten Geschichten zusammenpassen."
   },
-  "boundary": {
-    "title": "Was Beziehungsdaten zeigen",
-    "body": "Eine schwedische Registerstudie mit 66.063 Ehen fand keine konsistenten Belege dafür, dass astrologisch günstige Paare häufiger heiraten oder sich seltener scheiden lassen.",
-    "source": "Offene Studie lesen"
-  },
-  "selection": {
-    "title": "Zwei Sonnenzeichen wählen",
-    "desc": "Deine Auswahl bleibt in diesem Browser. Zeichen, Geburtsdaten und Paarergebnisse werden nicht an Analytics gesendet.",
-    "first": "Erstes Zeichen",
-    "second": "Zweites Zeichen",
-    "placeholder": "Zeichen wählen",
-    "open": "Gesprächskarte öffnen"
+  "pick": {
+    "you": "Du",
+    "them": "Die andere Person",
+    "first": "Tippe auf dein Zeichen",
+    "second": "Jetzt auf das andere Zeichen",
+    "again": "Zwei andere Zeichen wählen",
+    "question": "Eine Frage für euch beide"
   },
   "zodiac": {
     "aries": "Widder",
@@ -41,48 +35,122 @@
     "air": "Luft",
     "water": "Wasser"
   },
+  "traits": {
+    "aries": "Fängt als Erstes an und redet offen.",
+    "taurus": "Lässt sich Zeit und bleibt treu.",
+    "gemini": "Fragt alles und springt von Idee zu Idee.",
+    "cancer": "Merkt sich Kleines und kümmert sich.",
+    "leo": "Bringt Wärme mit und gibt gern.",
+    "virgo": "Sieht Details und repariert Kaputtes.",
+    "libra": "Wägt beide Seiten ab und hält Frieden.",
+    "scorpio": "Fühlt tief und bewahrt Geheimnisse.",
+    "sagittarius": "Will sehen, was hinter dem Hügel liegt.",
+    "capricorn": "Macht einen Plan und zieht ihn durch.",
+    "aquarius": "Denkt anders und schätzt Freiheit.",
+    "pisces": "Träumt viel und spürt Stimmungen."
+  },
+  "tips": {
+    "aries": "Antworte schnell, auch wenn es „später“ heißt.",
+    "taurus": "Nicht drängen. Sag vorher, was sich ändert.",
+    "gemini": "Schick den lustigen Link. Haltet das Gespräch am Laufen.",
+    "cancer": "Frag nach dem Tag und warte auf die Antwort.",
+    "leo": "Sag laut Danke.",
+    "virgo": "Sei genau. „Um sechs“ ist besser als „bald“.",
+    "libra": "Biete zwei Dinge an statt „egal was?“.",
+    "scorpio": "Sei früh ehrlich. Eine kleine Wahrheit heute wiegt weniger.",
+    "sagittarius": "Lass einen Tag ohne Plan.",
+    "capricorn": "Halte die ausgemachte Zeit ein.",
+    "aquarius": "Gib Raum und komm mit einer Frage zurück.",
+    "pisces": "Erst sanft reden, dann lösen."
+  },
+  "pairs": {
+    "fire-fire": {
+      "name": "Zwei Flammen",
+      "text": "Ihr treibt euch gegenseitig an. Alles startet schnell, und jemand muss Wasser mitbringen.",
+      "ask": "Wer sagt Stopp, wenn wir beide zu schnell sind?"
+    },
+    "earth-fire": {
+      "name": "Lagerfeuer",
+      "text": "Eine Person zündet an, die andere hält es am Brennen. Das Tempo ist verschieden, die Wärme bleibt.",
+      "ask": "Welches Tempo tut jedem von uns gut?"
+    },
+    "air-fire": {
+      "name": "Wind und Flamme",
+      "text": "Ideen machen das Feuer größer. Eure Abende werden lang.",
+      "ask": "Welche unserer Ideen wollen wir wirklich umsetzen?"
+    },
+    "fire-water": {
+      "name": "Dampf",
+      "text": "Eins kocht, eins fließt. Zusammen bewegt ihr viel, wenn niemand überhitzt.",
+      "ask": "Was beruhigt dich nach einem Streit?"
+    },
+    "earth-earth": {
+      "name": "Zwei Berge",
+      "text": "Ihr baut langsam, und es hält. Lasst ein Fenster offen für Neues.",
+      "ask": "Was probieren wir diesen Monat Neues aus?"
+    },
+    "air-earth": {
+      "name": "Drachen über dem Feld",
+      "text": "Eins fliegt, eins hält die Schnur. Ihr braucht euch mehr, als es aussieht.",
+      "ask": "Wann willst du Freiheit, und wann willst du mich in der Nähe?"
+    },
+    "earth-water": {
+      "name": "Garten nach dem Regen",
+      "text": "Eins gibt Form, eins gibt Leben. Stille Fürsorge wächst hier gut.",
+      "ask": "Welche kleine Geste zeigt dir, dass du wichtig bist?"
+    },
+    "air-air": {
+      "name": "Zwei Brisen",
+      "text": "Das Gespräch endet nie. Entscheidet eine Sache, bevor ihr das Thema wechselt.",
+      "ask": "Worüber haben wir oft geredet und nie entschieden?"
+    },
+    "air-water": {
+      "name": "Seewind",
+      "text": "Eins wirbelt auf, eins geht tiefer. Ein kleiner Witz macht schwere Tage leichter.",
+      "ask": "Woran merke ich, dass du ernst reden willst?"
+    },
+    "water-water": {
+      "name": "Zwei Flüsse",
+      "text": "Ihr versteht euch ohne Worte. Sagt es trotzdem ab und zu.",
+      "ask": "Was hätte ich dich fragen sollen?"
+    }
+  },
   "result": {
-    "label": "Kulturelle Symbole, kein Urteil",
-    "pair_title": "{first} × {second}",
-    "elements": "Traditionelle Elemente: {first} × {second}",
     "boundary": "Keine Punktzahl zeigt, ob zwei Menschen gut kommunizieren, sich sicher fühlen oder zusammenbleiben. Nutzt eure echten Erfahrungen.",
-    "prompt1_title": "Erwartungen",
-    "prompt1_body": "Was braucht jede Person, um sich respektiert zu fühlen, und wurde es klar gesagt?",
-    "prompt2_title": "Spannung",
-    "prompt2_body": "Welches Verhalten hält das Gespräch bei Uneinigkeit sicher und konkret?",
-    "prompt3_title": "Wiedergutmachung",
-    "prompt3_body": "Welche kleine Handlung kann jede Person nach einem Missverständnis tun?",
-    "evidence_title": "Evidenzgrenze",
-    "evidence_body": "Sonnenzeichen-Paare sagten in der großen Registerstudie weder Partnerwahl noch Scheidung konsistent voraus. Eine kulturvergleichende Studie fand auch kaum Unterstützung für eine Vorhersage gemessener Persönlichkeit.",
     "source_relationship": "Ehe- und Scheidungsstudie",
     "source_personality": "Persönlichkeitsstudie"
   },
-  "common": {
-    "back": "Anderes Paar wählen"
+  "boundary": {
+    "title": "Was Beziehungsdaten zeigen",
+    "body": "Eine schwedische Registerstudie mit 66.063 Ehen fand keine konsistenten Belege dafür, dass astrologisch günstige Paare häufiger heiraten oder sich seltener scheiden lassen.",
+    "source": "Offene Studie lesen"
   },
   "share": {
-    "button": "Fragenkarte teilen",
-    "title": "Sternzeichen-Paarkarten",
-    "text": "Mach aus Sternzeichen-Folklore echte Beziehungsfragen – ohne Kompatibilitätswert.",
-    "success": "Ohne die gewählten Zeichen geteilt.",
-    "copied": "Link ohne die gewählten Zeichen kopiert.",
-    "error": "Teilen war nicht möglich. Bitte kopiere die Seitenadresse."
+    "button": "An Freunde senden",
+    "title": "Welche Sternzeichen passen?",
+    "text": "Sternzeichen: Tippe auf zwei Zeichen und sieh, was alte Geschichten erzählen.",
+    "copied": "Kopiert!",
+    "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+    "save": "Als Bild speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen"
   },
-  "related": {
-    "title": "Mit einer messbaren Aktivität weitermachen",
-    "iq": "10-Rätsel-Challenge",
-    "iq_desc": "Ohne Zeitlimit lösen",
-    "tarot": "Tages-Tarot",
-    "tarot_desc": "Zieh deine heutige Karte",
+  "next": {
+    "title": "Probier als Nächstes",
+    "tarot": "Tägliche Tarot-Lesung",
+    "tarot_line": "Drei Karten für heute",
+    "soul": "Seelenalter-Test",
     "attachment": "Bindungsstil",
-    "attachment_desc": "Erkunde Beziehungsmuster"
+    "love": "MBTI Liebes-Match"
   },
   "footer": {
     "privacy": "Datenschutz",
     "home": "DopaBrain-Startseite"
   },
   "accessibility": {
-    "skip": "Zum Hauptinhalt springen"
+    "skip": "Zum Hauptinhalt springen",
+    "lang": "Sprache ändern",
+    "theme": "Hell oder dunkel"
   },
   "about": {
     "title": "Tierkreis-Folklore vs. Beziehungswissenschaft",

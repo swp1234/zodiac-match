@@ -1,25 +1,19 @@
 {
   "meta": {
-    "title": "Tarjetas de diálogo zodiacal | Cultura, no puntuación",
-    "description": "Elige dos signos solares para una tarjeta privada sin puntuación y con el límite de la evidencia visible."
+    "title": "Compatibilidad de signos | DopaBrain",
+    "description": "Compatibilidad de signos: toca dos signos y mira qué cuentan las viejas historias."
   },
   "app": {
-    "eyebrow": "Folclore astrológico occidental · no es ciencia de relaciones",
-    "title": "Tarjetas de diálogo zodiacal",
-    "subtitle": "Convierte dos signos solares en preguntas reales, sin una puntuación de compatibilidad."
+    "title": "Compatibilidad de signos",
+    "subtitle": "Toca dos signos y mira cómo se llevan según las viejas historias."
   },
-  "boundary": {
-    "title": "Qué encontraron los datos",
-    "body": "Un estudio de registros suecos con 66.063 matrimonios no halló evidencia consistente de que las parejas favorecidas por la astrología se casaran más o tuvieran menor riesgo de divorcio.",
-    "source": "Leer el estudio abierto"
-  },
-  "selection": {
-    "title": "Elige dos signos solares",
-    "desc": "Tus elecciones se quedan en este navegador. No enviamos signos, fechas de nacimiento ni resultados a Analytics.",
-    "first": "Primer signo",
-    "second": "Segundo signo",
-    "placeholder": "Elegir un signo",
-    "open": "Abrir tarjeta de diálogo"
+  "pick": {
+    "you": "Tú",
+    "them": "La otra persona",
+    "first": "Toca tu signo",
+    "second": "Ahora toca el otro signo",
+    "again": "Elegir otros dos signos",
+    "question": "Una pregunta para los dos"
   },
   "zodiac": {
     "aries": "Aries",
@@ -41,48 +35,122 @@
     "air": "Aire",
     "water": "Agua"
   },
+  "traits": {
+    "aries": "Empieza primero y habla claro.",
+    "taurus": "Se toma su tiempo y es leal.",
+    "gemini": "Lo pregunta todo y salta de idea en idea.",
+    "cancer": "Recuerda los detalles y cuida a la gente.",
+    "leo": "Da calor a la sala y es generoso.",
+    "virgo": "Ve los detalles y arregla lo que está roto.",
+    "libra": "Mira los dos lados y mantiene la paz.",
+    "scorpio": "Siente hondo y guarda bien los secretos.",
+    "sagittarius": "Quiere ver qué hay detrás de la colina.",
+    "capricorn": "Hace un plan y lo termina.",
+    "aquarius": "Piensa distinto y valora la libertad.",
+    "pisces": "Imagina mucho y nota los ánimos."
+  },
+  "tips": {
+    "aries": "Responde pronto, aunque sea “luego”.",
+    "taurus": "No metas prisa. Avisa antes de un cambio.",
+    "gemini": "Manda ese enlace gracioso. Que siga la charla.",
+    "cancer": "Pregunta cómo fue el día y espera la respuesta.",
+    "leo": "Da las gracias en voz alta.",
+    "virgo": "Sé exacto. “A las seis” es mejor que “pronto”.",
+    "libra": "Ofrece dos opciones en vez de “¿lo que sea?”.",
+    "scorpio": "Sé sincero pronto. Una verdad pequeña hoy pesa menos.",
+    "sagittarius": "Deja un día sin plan.",
+    "capricorn": "Cumple la hora que acordasteis.",
+    "aquarius": "Da espacio y luego vuelve con una pregunta.",
+    "pisces": "Primero habla con suavidad, después resuelve."
+  },
+  "pairs": {
+    "fire-fire": {
+      "name": "Dos llamas",
+      "text": "Os empujáis a avanzar. Todo empieza rápido, y alguien tiene que traer agua.",
+      "ask": "¿Quién dice basta cuando los dos vamos demasiado rápido?"
+    },
+    "earth-fire": {
+      "name": "Hoguera",
+      "text": "Uno la enciende y el otro la mantiene. El ritmo cambia, el calor queda.",
+      "ask": "¿Qué ritmo le va bien a cada uno?"
+    },
+    "air-fire": {
+      "name": "Viento y llama",
+      "text": "Las ideas avivan el fuego. Vuestras noches se alargan.",
+      "ask": "¿Cuál de nuestras ideas queremos hacer de verdad?"
+    },
+    "fire-water": {
+      "name": "Vapor",
+      "text": "Uno hierve y el otro fluye. Juntos movéis cosas, si nadie se calienta de más.",
+      "ask": "¿Qué te ayuda a calmarte después de discutir?"
+    },
+    "earth-earth": {
+      "name": "Dos montañas",
+      "text": "Construís despacio y aguanta. Dejad una ventana abierta a lo nuevo.",
+      "ask": "¿Qué cosa nueva probamos este mes?"
+    },
+    "air-earth": {
+      "name": "Cometa sobre el campo",
+      "text": "Uno vuela y el otro sujeta el hilo. Os necesitáis más de lo que parece.",
+      "ask": "¿Cuándo quieres libertad y cuándo me quieres cerca?"
+    },
+    "earth-water": {
+      "name": "Jardín tras la lluvia",
+      "text": "Uno da forma y el otro da vida. Aquí crece bien el cuidado callado.",
+      "ask": "¿Qué pequeño gesto te hace sentir querido?"
+    },
+    "air-air": {
+      "name": "Dos brisas",
+      "text": "La charla no termina nunca. Decidid una cosa antes de cambiar de tema.",
+      "ask": "¿De qué hemos hablado sin decidirlo nunca?"
+    },
+    "air-water": {
+      "name": "Viento del mar",
+      "text": "Uno agita y el otro da profundidad. Una broma ligera alivia un día pesado.",
+      "ask": "¿Cómo noto que quieres hablar en serio?"
+    },
+    "water-water": {
+      "name": "Dos ríos",
+      "text": "Os entendéis sin palabras. Decidlo igual, de vez en cuando.",
+      "ask": "¿Qué te habría gustado que te preguntara?"
+    }
+  },
   "result": {
-    "label": "Símbolos culturales, no un veredicto",
-    "pair_title": "{first} × {second}",
-    "elements": "Elementos tradicionales: {first} × {second}",
     "boundary": "Ninguna puntuación dice si dos personas se comunicarán bien, se sentirán seguras o seguirán juntas. Usa experiencias reales.",
-    "prompt1_title": "Expectativas",
-    "prompt1_body": "¿Qué necesita cada persona para sentirse respetada y lo han dicho con claridad?",
-    "prompt2_title": "Tensión",
-    "prompt2_body": "Cuando discrepan, ¿qué conducta mantiene la conversación segura y concreta?",
-    "prompt3_title": "Reparación",
-    "prompt3_body": "¿Qué pequeña acción puede hacer cada persona después de un malentendido?",
-    "evidence_title": "Límite de la evidencia",
-    "evidence_body": "Las parejas de signos no predijeron de forma consistente el matrimonio ni el divorcio en el estudio amplio. Otro estudio intercultural encontró poco apoyo para predecir la personalidad medida.",
     "source_relationship": "Estudio de matrimonio y divorcio",
     "source_personality": "Estudio de personalidad"
   },
-  "common": {
-    "back": "Elegir otra pareja"
+  "boundary": {
+    "title": "Qué encontraron los datos",
+    "body": "Un estudio de registros suecos con 66.063 matrimonios no halló evidencia consistente de que las parejas favorecidas por la astrología se casaran más o tuvieran menor riesgo de divorcio.",
+    "source": "Leer el estudio abierto"
   },
   "share": {
-    "button": "Compartir tarjeta de preguntas",
-    "title": "Tarjetas de diálogo zodiacal",
-    "text": "Convierte el folclore zodiacal en preguntas reales de relación, sin puntuación.",
-    "success": "Compartido sin incluir los signos elegidos.",
-    "copied": "Enlace copiado sin incluir los signos elegidos.",
-    "error": "No se pudo compartir. Copia la dirección de la página."
+    "button": "Enviar a un amigo",
+    "title": "Compatibilidad de signos",
+    "text": "Compatibilidad de signos: toca dos signos y mira qué cuentan las viejas historias.",
+    "copied": "¡Copiado!",
+    "error": "No se copió el enlace. Copia la dirección del navegador.",
+    "save": "Guardar como imagen",
+    "hold": "Mantén pulsada la imagen para guardarla.",
+    "close": "Cerrar"
   },
-  "related": {
-    "title": "Continúa con una actividad medible",
-    "iq": "Reto de 10 acertijos",
-    "iq_desc": "Resuelve sin cronómetro",
-    "tarot": "Tarot Diario",
-    "tarot_desc": "Saca la carta de hoy",
+  "next": {
+    "title": "Prueba uno de estos",
+    "tarot": "Lectura Diaria de Tarot",
+    "tarot_line": "Tres cartas para hoy",
+    "soul": "Test de Edad del Alma",
     "attachment": "Estilo de Apego",
-    "attachment_desc": "Explora patrones de relación"
+    "love": "Test de Amor MBTI"
   },
   "footer": {
     "privacy": "Privacidad",
     "home": "Inicio de DopaBrain"
   },
   "accessibility": {
-    "skip": "Saltar al contenido principal"
+    "skip": "Saltar al contenido principal",
+    "lang": "Cambiar idioma",
+    "theme": "Cambiar entre claro y oscuro"
   },
   "about": {
     "title": "Folklore Zodiacal vs Ciencia de las Relaciones",

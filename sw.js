@@ -1,6 +1,6 @@
 // Service Worker for Zodiac Match App
 
-const CACHE_NAME = 'zodiac-pair-cards-v9-fortune-theme';
+const CACHE_NAME = 'zodiac-match-v10-cats';
 const APP_ROOT = new URL('./', self.location.href);
 const urlsToCache = [
     './',
@@ -9,6 +9,7 @@ const urlsToCache = [
     './css/style.css',
     './js/i18n.js',
     './js/app.js',
+    './js/signs.js',
     './js/locales/ko.json',
     './js/locales/en.json',
     './js/locales/ja.json',

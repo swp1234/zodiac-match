@@ -1,191 +1,238 @@
 (() => {
   "use strict";
 
-  const SIGNS = [
-    ["aries", "♈", "fire"], ["taurus", "♉", "earth"], ["gemini", "♊", "air"], ["cancer", "♋", "water"],
-    ["leo", "♌", "fire"], ["virgo", "♍", "earth"], ["libra", "♎", "air"], ["scorpio", "♏", "water"],
-    ["sagittarius", "♐", "fire"], ["capricorn", "♑", "earth"], ["aquarius", "♒", "air"], ["pisces", "♓", "water"],
-  ];
-  const SIGN_MAP = new Map(SIGNS.map(([id, icon, element]) => [id, { icon, element }]));
+  const SIGNS = {
+    aries: "fire", taurus: "earth", gemini: "air", cancer: "water", leo: "fire", virgo: "earth",
+    libra: "air", scorpio: "water", sagittarius: "fire", capricorn: "earth", aquarius: "air", pisces: "water",
+  };
+  const IDS = Object.keys(SIGNS);
   const ALLOWED_SURFACES = new Set(["direct", "zh_zodiac_guide_primary"]);
-  const ALLOWED_TARGETS = new Set(["daily_tarot", "iq_test", "attachment_style", "reaction_test", "blood_type_culture"]);
+  const HOME = "https://dopabrain.com/zodiac-match/";
+  const $ = id => document.getElementById(id);
+  const cats = window.ZODIAC_CATS;
+  const t = key => window.i18n.t(key);
+  const language = () => window.i18n.getCurrentLanguage();
+  const touch = () => matchMedia("(pointer: coarse)").matches;
 
-  class ZodiacPairCards {
-    constructor() {
-      this.first = document.getElementById("first-sign");
-      this.second = document.getElementById("second-sign");
-      this.openButton = document.getElementById("open-card");
-      this.selection = document.getElementById("selection-screen");
-      this.result = document.getElementById("result-screen");
-      this.shareStatus = document.getElementById("share-status");
-      this.started = false;
-      this.opened = false;
-      this.surface = this.getSurface();
-      this.populateSigns();
-      this.attachEvents();
-      this.updateRelatedLinks();
-      this.track("zodiac_pair_view", { content_language: this.language(), entry_surface: this.surface });
-      if (new URLSearchParams(location.search).get("start") === "1") requestAnimationFrame(() => this.selection.scrollIntoView({ block: "start" }));
-    }
+  // Each event is sent once per load and never carries a sign.
+  const sent = new Set();
+  function track(name, params = {}) {
+    if (sent.has(name)) return;
+    sent.add(name);
+    if (typeof window.gtag === "function") window.gtag("event", name, { event_category: "zodiac_pair", ...params });
+  }
+  const wanted = new URLSearchParams(location.search).get("surface") || "direct";
+  const surface = ALLOWED_SURFACES.has(wanted) ? wanted : "direct";
 
-    language() { return window.i18n?.getCurrentLanguage?.() || document.documentElement.lang || "en"; }
-    getSurface() {
-      const value = new URLSearchParams(location.search).get("surface") || "direct";
-      return ALLOWED_SURFACES.has(value) ? value : "direct";
-    }
-    track(name, params = {}) {
-      if (typeof window.gtag === "function") window.gtag("event", name, { event_category: "zodiac_pair", ...params });
-    }
-    t(key) { return window.i18n.t(key); }
-    format(key, values) {
-      return Object.entries(values).reduce((text, [name, value]) => text.replaceAll(`{${name}}`, value), this.t(key));
-    }
+  const picked = [null, null];
+  let turn = 0;
+  const pairKey = () => picked.map(sign => SIGNS[sign]).sort().join("-");
 
-    populateSigns() {
-      const selected = [this.first.value, this.second.value];
-      [this.first, this.second].forEach((select, index) => {
-        select.replaceChildren();
-        const placeholder = document.createElement("option");
-        placeholder.value = "";
-        placeholder.textContent = this.t("selection.placeholder");
-        select.appendChild(placeholder);
-        for (const [id, icon] of SIGNS) {
-          const option = document.createElement("option");
-          option.value = id;
-          option.textContent = `${icon} ${this.t(`zodiac.${id}`)}`;
-          select.appendChild(option);
-        }
-        select.value = selected[index] || "";
-      });
-      this.syncButton();
-    }
-
-    attachEvents() {
-      [this.first, this.second].forEach(select => select.addEventListener("change", () => this.onChoice()));
-      this.openButton.addEventListener("click", () => this.openCard());
-      document.getElementById("back-button").addEventListener("click", () => this.restart());
-      document.getElementById("share-button").addEventListener("click", () => this.share());
-      document.querySelectorAll("#related-links [data-target-slug]").forEach((link, index) => link.addEventListener("click", () => {
-        const target = link.dataset.targetSlug;
-        if (ALLOWED_TARGETS.has(target)) this.track("zodiac_pair_related_click", { target_slug: target, target_rank: index + 1 });
-        if (typeof window.gtag === "function") {
-          window.gtag("event", "content_cta_click", {
-            cta_surface: "zodiac_match_related",
-            destination: link.getAttribute("href"),
-            source: "zodiac_match",
-            lang: this.language()
-          });
-        }
-      }));
-      this.setupLanguageSelector();
-    }
-
-    onChoice() {
-      this.syncButton();
-      if (!this.started && (this.first.value || this.second.value)) {
-        this.started = true;
-        this.track("zodiac_pair_start", { content_language: this.language(), entry_surface: this.surface });
-      }
-    }
-    syncButton() { this.openButton.disabled = !(this.first.value && this.second.value); }
-
-    openCard() {
-      if (!SIGN_MAP.has(this.first.value) || !SIGN_MAP.has(this.second.value)) return;
-      this.renderCard();
-      this.selection.hidden = true;
-      this.result.hidden = false;
-      this.shareStatus.textContent = "";
-      if (!this.opened) {
-        this.opened = true;
-        this.track("zodiac_pair_open", { content_language: this.language(), entry_surface: this.surface });
-      }
-      this.result.scrollIntoView({ block: "start" });
-      document.getElementById("back-button").focus({ preventScroll: true });
-    }
-
-    renderCard() {
-      const firstName = this.t(`zodiac.${this.first.value}`);
-      const secondName = this.t(`zodiac.${this.second.value}`);
-      const firstElement = this.t(`elements.${SIGN_MAP.get(this.first.value).element}`);
-      const secondElement = this.t(`elements.${SIGN_MAP.get(this.second.value).element}`);
-      document.getElementById("pair-title").textContent = this.format("result.pair_title", { first: firstName, second: secondName });
-      document.getElementById("pair-elements").textContent = this.format("result.elements", { first: firstElement, second: secondElement });
-    }
-
-    restart() {
-      this.result.hidden = true;
-      this.selection.hidden = false;
-      this.shareStatus.textContent = "";
-      this.track("zodiac_pair_restart");
-      this.selection.scrollIntoView({ block: "start" });
-      this.first.focus({ preventScroll: true });
-    }
-
-    updateRelatedLinks() {
-      const base = (window.location.origin && window.location.origin !== "null") ? window.location.origin : "https://dopabrain.com";
-      const lang = this.language();
-      document.querySelectorAll("#related-links a").forEach(link => {
-        const rawHref = link.getAttribute("data-base-href") || link.getAttribute("href");
-        if (!rawHref || rawHref.startsWith("http") || rawHref.startsWith("#")) return;
-        const url = new URL(rawHref, base);
-        url.searchParams.set("lang", lang);
-        if (!url.searchParams.has("source")) url.searchParams.set("source", "zodiac_match_result");
-        link.href = url.pathname + url.search;
-      });
-    }
-
-    setupLanguageSelector() {
-      const toggle = document.getElementById("lang-toggle");
-      const menu = document.getElementById("lang-menu");
-      toggle.addEventListener("click", () => {
-        const open = menu.hasAttribute("hidden");
-        menu.toggleAttribute("hidden");
-        toggle.setAttribute("aria-expanded", String(open));
-      });
-      menu.querySelectorAll("[data-lang]").forEach(button => button.addEventListener("click", async () => {
-        await window.i18n.setLanguage(button.dataset.lang);
-        menu.setAttribute("hidden", "");
-        toggle.setAttribute("aria-expanded", "false");
-        this.populateSigns();
-        this.updateRelatedLinks();
-        if (!this.result.hidden) this.renderCard();
-      }));
-      document.addEventListener("click", event => {
-        if (toggle.contains(event.target) || menu.contains(event.target)) return;
-        menu.setAttribute("hidden", "");
-        toggle.setAttribute("aria-expanded", "false");
-      });
-    }
-
-    shareUrl() {
-      const url = new URL(location.origin + location.pathname);
-      url.searchParams.set("lang", this.language());
-      return url.toString();
-    }
-    async share() {
-      const data = { title: this.t("share.title"), text: this.t("share.text"), url: this.shareUrl() };
-      try {
-        if (navigator.share) {
-          await navigator.share(data);
-          this.track("zodiac_pair_share", { method: "native" });
-          this.shareStatus.textContent = this.t("share.success");
-          return;
-        }
-        await navigator.clipboard.writeText(`${data.text} ${data.url}`);
-        this.track("zodiac_pair_share", { method: "clipboard" });
-        this.shareStatus.textContent = this.t("share.copied");
-      } catch (error) {
-        if (error?.name !== "AbortError") this.shareStatus.textContent = this.t("share.error");
-      }
-    }
+  function renderPicker() {
+    [["slot-you", "you"], ["slot-them", "them"]].forEach(([id, who], index) => {
+      const sign = picked[index];
+      const slot = $(id);
+      slot.innerHTML = `<small></small><span class="zm-cat">${sign ? cats.one(sign) : "?"}</span><b></b>`;
+      slot.querySelector("small").textContent = t(`pick.${who}`);
+      slot.querySelector("b").textContent = sign ? t(`zodiac.${sign}`) : "";
+      slot.setAttribute("aria-pressed", String(turn === index));
+    });
+    $("pick-title").textContent = t(turn ? "pick.second" : "pick.first");
+    $("signs").replaceChildren(...IDS.map(sign => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.sign = sign;
+      button.innerHTML = `${cats.one(sign)}<span></span>`;
+      button.lastChild.textContent = t(`zodiac.${sign}`);
+      button.addEventListener("click", () => pick(sign));
+      return button;
+    }));
   }
 
-  document.addEventListener("DOMContentLoaded", async () => {
-    try {
-      await window.i18n.ready;
-      window.zodiacPairCards = new ZodiacPairCards();
-    } finally {
-      document.getElementById("app-loader")?.remove();
+  function pick(sign) {
+    picked[turn] = sign;
+    track("zodiac_pair_start", { content_language: language(), entry_surface: surface });
+    if (picked[0] && picked[1]) return openResult(true);
+    turn = picked[0] ? 1 : 0;
+    renderPicker();
+    $("signs").querySelector(`[data-sign="${sign}"]`).focus({ preventScroll: true });
+  }
+
+  function person(index) {
+    const sign = picked[index];
+    const other = index ? "you" : "them";
+    const card = document.createElement("section");
+    card.className = "zm-card zm-person";
+    card.innerHTML = `${cats.one(sign)}<div><small></small><h2></h2><p></p><p class="zm-tip"><b></b> <span></span></p></div>`;
+    card.querySelector("small").textContent = t(index ? "pick.them" : "pick.you");
+    card.querySelector("h2").textContent = t(`zodiac.${sign}`);
+    card.querySelector("p").textContent = t(`traits.${sign}`);
+    card.querySelector("b").textContent = `${t(`pick.${other}`)}:`;
+    card.querySelector(".zm-tip span").textContent = t(`tips.${sign}`);
+    return card;
+  }
+  const names = () => `${t(`zodiac.${picked[0]}`)} × ${t(`zodiac.${picked[1]}`)}`;
+  const scene = () => cats.pair(picked[0], picked[1], SIGNS[picked[0]], SIGNS[picked[1]]);
+  function renderResult() {
+    const key = pairKey();
+    $("scene").innerHTML = scene();
+    $("pair-title").textContent = names();
+    $("pair-name").textContent = t(`pairs.${key}.name`);
+    $("pair-elements").textContent = picked.map(sign => t(`elements.${SIGNS[sign]}`)).join(" + ");
+    $("pair-text").textContent = t(`pairs.${key}.text`);
+    $("people").replaceChildren(person(0), person(1));
+    $("pair-question").textContent = t(`pairs.${key}.ask`);
+  }
+  function show(result) {
+    $("selection-screen").hidden = result;
+    $("result-screen").hidden = !result;
+    $("share-status").textContent = "";
+    window.scrollTo(0, 0);
+  }
+  function openResult(push) {
+    if (push) history.pushState({ step: "result" }, "");
+    renderResult();
+    show(true);
+    track("zodiac_pair_open", { content_language: language(), entry_surface: surface });
+    $("pair-name").focus({ preventScroll: true });
+  }
+  // With the phone's back button the first sign stays, so another person is one tap away.
+  function openPicker() {
+    picked[1] = null;
+    turn = picked[0] ? 1 : 0;
+    renderPicker();
+    show(false);
+  }
+
+  async function share() {
+    const url = new URL(HOME);
+    url.searchParams.set("lang", language());
+    const data = { title: t("share.title"), text: t("share.text"), url: url.href };
+    const copy = async () => { await navigator.clipboard.writeText(`${data.text} ${data.url}`); return t("share.copied"); };
+    const native = async () => { await navigator.share(data); return ""; };
+    for (const way of touch() ? [native, copy] : [copy, native]) {
+      try {
+        $("share-status").textContent = await way();
+        track("zodiac_pair_share", { method: way === native ? "native" : "clipboard" });
+        return;
+      } catch (error) {
+        if (error?.name === "AbortError") return;
+      }
     }
-  });
+    $("share-status").textContent = t("share.error");
+  }
+
+  function wrap(x, text, width) {
+    const parts = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? [...text] : text.split(/(?<= )/);
+    const lines = [""];
+    for (const part of parts) {
+      const next = lines.at(-1) + part;
+      if (x.measureText(next.trimEnd()).width > width && lines.at(-1) && !/^[、。，！？!?.]$/.test(part)) lines.push(part);
+      else lines[lines.length - 1] = next;
+    }
+    return lines.map(line => line.trim());
+  }
+  async function savePicture() {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const x = canvas.getContext("2d");
+    x.fillStyle = "#12243A";
+    x.fillRect(0, 0, 1080, 1350);
+    const image = new Image();
+    image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(scene().replace("<svg ", '<svg width="960" height="560" '))}`;
+    await image.decode();
+    x.drawImage(image, 60, 60, 960, 560);
+    x.strokeStyle = "#D9A941";
+    x.lineWidth = 3;
+    x.strokeRect(36, 36, 1008, 1278);
+    x.textAlign = "center";
+    const key = pairKey();
+    const put = (text, font, color, y, step, rows) => {
+      x.font = font;
+      x.fillStyle = color;
+      wrap(x, text, 880).slice(0, rows).forEach(row => { x.fillText(row, 540, y, 900); y += step; });
+      return y;
+    };
+    let y = put(names(), "700 44px system-ui, sans-serif", "#D9A941", 712, 56, 2);
+    y = put(t(`pairs.${key}.name`), "800 80px Georgia, serif", "#F7EFDC", y + 46, 92, 2);
+    y = put(t(`pairs.${key}.text`), "400 38px system-ui, sans-serif", "#E4DCC4", y, 54, 5);
+    put(t(`pairs.${key}.ask`), "700 38px system-ui, sans-serif", "#D9A941", y + 22, 52, 3);
+    x.font = "700 32px system-ui, sans-serif";
+    x.fillStyle = "#BCC8D3";
+    x.fillText("dopabrain.com/zodiac-match", 540, 1284);
+    const url = canvas.toDataURL("image/png");
+    track("save_image");
+    if (!touch()) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "zodiac-match.png";
+      link.click();
+      return;
+    }
+    $("card-image").src = url;
+    $("card-image").alt = `${names()}: ${t(`pairs.${key}.name`)}`;
+    $("card-dialog").showModal();
+  }
+
+  function syncLinks() {
+    document.querySelectorAll('a[href^="/"]').forEach(link => {
+      const url = new URL(link.getAttribute("href"), location.origin);
+      url.searchParams.set("lang", language());
+      link.setAttribute("href", url.pathname + url.search);
+    });
+  }
+
+  function setUp() {
+    const root = document.documentElement;
+    const themeIcon = () => { $("theme-toggle").textContent = root.dataset.theme === "light" ? "🌙" : "☀️"; };
+    try { root.dataset.theme = localStorage.getItem("theme") || root.dataset.theme; } catch (_) { /* storage is off */ }
+    themeIcon();
+    $("theme-toggle").addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (_) { /* storage is off */ }
+      themeIcon();
+    });
+
+    const menu = $("lang-menu");
+    const openMenu = open => { menu.hidden = !open; $("lang-toggle").setAttribute("aria-expanded", String(open)); };
+    $("lang-toggle").addEventListener("click", () => openMenu(menu.hidden));
+    document.addEventListener("click", event => { if (!event.target.closest(".zm-lang")) openMenu(false); });
+    document.addEventListener("keydown", event => { if (event.key === "Escape" && !menu.hidden) { openMenu(false); $("lang-toggle").focus(); } });
+    menu.querySelectorAll("[data-lang]").forEach(button => button.addEventListener("click", async () => {
+      await window.i18n.setLanguage(button.dataset.lang);
+      openMenu(false);
+      $("lang-toggle").focus();
+      syncLinks();
+      renderPicker();
+      if (!$("result-screen").hidden) renderResult();
+    }));
+
+    ["slot-you", "slot-them"].forEach((id, index) => $(id).addEventListener("click", () => { turn = index; renderPicker(); }));
+    $("back-button").addEventListener("click", () => {
+      track("zodiac_pair_restart");
+      picked[0] = null;
+      if (history.state?.step === "result") history.back();
+      else openPicker();
+    });
+    $("share-button").addEventListener("click", share);
+    $("save-button").addEventListener("click", () => savePicture().catch(error => console.warn("card", error)));
+    $("card-close").addEventListener("click", () => $("card-dialog").close());
+    document.querySelectorAll("#related-links a").forEach((link, index) => link.addEventListener("click", () => {
+      track("zodiac_pair_related_click", { target_slug: link.dataset.targetSlug, target_rank: index + 1 });
+      track("content_cta_click", { cta_surface: "zodiac_match_related", destination: link.pathname });
+    }));
+    window.addEventListener("popstate", event => {
+      if (event.state?.step === "result" && picked[0] && picked[1]) openResult(false);
+      else openPicker();
+    });
+    if (history.state?.step === "result") history.replaceState(null, "");
+
+    syncLinks();
+    renderPicker();
+    track("zodiac_pair_view", { content_language: language(), entry_surface: surface });
+  }
+
+  window.i18n.ready.then(setUp).finally(() => $("app-loader").remove());
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
