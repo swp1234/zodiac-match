@@ -1,6 +1,6 @@
 // Service Worker for Zodiac Match App
 
-const CACHE_NAME = 'zodiac-match-v15-preview';
+const CACHE_NAME = 'zodiac-match-v16-copy';
 const APP_ROOT = new URL('./', self.location.href);
 const urlsToCache = [
     './',
